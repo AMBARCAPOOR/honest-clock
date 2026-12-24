@@ -1,0 +1,720 @@
+486|It is now six minutes past eight and the sentence you are reading has|7,1,2,4,37,7,4,7,17,1,1,1,2,26,15,2,1,7,36,22,5,9,8,5,6,1
+446|Right now it is twenty-six minutes past seven and this line uses|4,1,1,3,31,6,4,9,18,1,1,2,2,23,16,2,1,10,34,25,7,4,8,6,6,1
+247|It is now seven minutes past four and the sentence you are reading uses|6,1,2,4,37,8,4,7,15,1,1,1,2,24,16,2,1,10,36,23,8,7,7,5,6,1
+701|At this moment it is nineteen minutes to twelve and this sentence is made of|5,1,2,4,43,8,3,9,19,1,1,2,5,29,16,1,1,8,31,27,4,7,6,3,5,1
+115|Right now it is five minutes to two and this line has|4,1,1,3,35,8,5,10,18,1,1,2,2,23,16,1,1,7,27,25,4,8,9,2,5,1
+636|The time is twenty-four minutes to eleven and the sentence you are reading is built from|5,2,2,4,42,9,4,7,16,1,1,4,4,28,19,1,1,12,31,26,9,7,8,3,7,1
+82|It is now twenty-two minutes past one and this line is made of|5,1,1,4,36,8,3,10,17,1,1,2,3,23,15,2,1,9,30,27,4,5,8,3,6,1
+207|It is twenty-seven minutes past three and this line is made of|5,1,1,4,38,7,2,9,16,1,1,2,3,23,14,2,1,10,33,26,5,7,7,4,6,1
+279|The time is twenty-one minutes to five and this sentence is made of|4,1,2,4,35,9,2,6,19,1,1,1,4,26,18,1,1,6,31,22,5,7,7,5,6,1
+84|At this moment it is twenty-four minutes past one and this sentence holds|5,1,2,4,34,8,3,9,19,1,1,2,4,25,16,2,1,8,36,27,6,7,7,5,6,1
+577|The time is twenty-three minutes to ten and the sentence you are reading is made of|6,1,2,5,42,7,3,8,16,1,1,1,4,24,16,1,1,10,33,26,5,6,6,7,7,1
+10|It is now ten minutes past twelve and the sentence you are reading has|7,1,2,4,36,8,4,8,17,1,1,2,2,25,15,2,1,9,33,25,6,7,9,4,6,1
+92|The time is twenty-eight minutes to two and the sentence you are reading has|6,1,2,4,42,7,5,9,16,1,1,1,3,26,17,1,1,8,31,25,5,8,7,4,7,1
+607|It is seven minutes past ten and the sentence you are reading has|7,1,2,4,32,5,4,7,16,1,1,1,2,22,16,2,1,8,36,24,6,6,8,7,6,1
+154|It is now twenty-six minutes to three and this line holds|3,1,1,4,36,9,3,10,18,1,1,3,2,25,15,1,1,9,28,24,5,5,7,4,6,1
+359|It is now one minute to six and this line uses|3,1,1,3,35,5,1,7,16,1,1,2,2,23,16,1,1,7,31,20,4,7,6,6,5,1
+588|It is twelve minutes to ten and the sentence you are reading holds|5,1,2,5,41,10,4,7,15,1,1,3,2,25,16,1,1,8,29,24,5,8,7,3,6,1
+422|The time is two minutes past seven and the sentence you are reading contains|7,1,3,4,40,9,3,8,16,1,1,1,3,25,15,2,1,10,32,25,5,7,6,4,6,1
+702|It is eighteen minutes to twelve and the sentence you are reading contains|6,1,3,4,37,6,5,8,18,1,1,2,2,24,16,1,1,10,34,24,7,6,6,7,6,1
+713|At this moment it is seven minutes to twelve and the sentence you are reading contains|7,1,3,4,45,8,4,9,17,1,1,3,4,28,16,1,1,12,33,26,7,9,5,4,6,1
+611|It is eleven minutes past ten and this sentence has|5,1,2,3,30,8,2,7,16,1,1,2,2,21,15,2,1,6,32,25,4,6,9,4,5,1
+572|It is now twenty-eight minutes to ten and the sentence you are reading has|6,1,2,4,39,7,5,9,18,1,1,1,2,30,15,1,1,8,29,24,5,6,7,3,7,1
+534|Right now it is six minutes to nine and the sentence you are reading holds|5,1,2,5,35,7,6,9,20,1,1,2,2,26,17,1,1,8,31,24,5,8,8,4,7,1
+357|The time is three minutes to six and the sentence you are reading contains|6,1,3,4,44,8,3,11,17,1,1,2,3,23,15,1,1,13,32,27,5,6,5,6,6,1
+250|It is now ten minutes past four and the sentence you are reading holds|6,1,2,5,32,7,4,7,16,1,1,2,2,22,18,2,1,8,34,25,6,7,10,5,6,1
+195|Right now it is a quarter past three and the sentence you are reading contains|9,1,3,4,37,6,4,8,17,1,1,1,1,26,16,2,2,14,35,24,7,6,6,7,6,1
+437|The time is seventeen minutes past seven and this sentence contains|5,1,3,3,43,9,2,10,15,1,1,1,3,26,14,2,1,10,31,28,4,6,5,3,5,1
+182|It is two minutes past three and the sentence you are reading uses|6,1,2,4,35,7,3,7,17,1,1,1,2,22,15,2,1,9,35,24,6,6,8,6,6,1
+524|At this moment it is sixteen minutes to nine and the sentence you are reading is made of|7,1,2,5,41,8,6,8,21,1,1,1,5,27,18,1,1,6,32,25,4,8,6,5,7,1
+64|The time is four minutes past one and the sentence you are reading is built from|6,2,2,4,35,8,6,10,18,1,1,3,4,21,18,2,1,12,32,27,9,4,8,4,6,1
+480|It is now eight o'clock and the sentence you are reading contains|6,1,5,4,36,6,5,8,19,1,2,2,1,25,17,1,1,7,31,22,3,8,7,5,6,1
+67|It is now seven minutes past one and this line contains|5,1,2,3,33,6,3,10,18,1,1,2,2,23,16,2,1,9,31,26,4,5,8,4,5,1
+456|It is twenty-four minutes to eight and this sentence uses|3,1,2,3,34,6,4,9,17,1,1,1,2,22,16,1,1,8,32,27,6,5,8,5,6,1
+341|Right now it is nineteen minutes to six and this line holds|3,1,1,4,32,7,4,9,20,1,1,3,2,26,16,1,1,8,29,24,5,5,8,5,6,1
+251|At this moment it is eleven minutes past four and this sentence has|6,1,2,3,39,7,2,9,17,1,1,2,4,27,14,2,1,8,35,26,5,9,7,3,5,1
+51|At this moment it is nine minutes to one and the sentence you are reading holds|6,1,2,5,37,7,4,9,20,1,1,2,4,26,16,1,1,8,33,25,5,8,6,5,7,1
+147|It is now twenty-seven minutes past two and the sentence you are reading uses|6,1,2,4,38,7,5,7,18,1,1,1,2,26,15,2,1,7,36,24,6,8,9,5,7,1
+638|Right now it is twenty-two minutes to eleven and this line has|4,1,1,3,35,7,4,9,19,1,1,3,2,29,16,1,1,9,28,24,6,5,8,4,6,1
+165|It is a quarter to three and the sentence you are reading contains|8,1,3,4,36,9,5,8,19,1,1,2,1,24,15,1,2,11,28,24,6,5,6,5,6,1
+552|The time is twelve minutes past nine and this line holds|4,1,1,4,35,8,2,9,14,1,1,4,3,23,16,2,1,10,30,24,7,7,7,2,5,1
+634|At this moment it is twenty-six minutes to eleven and this sentence uses|4,1,2,3,38,5,3,9,19,1,1,2,4,26,14,1,1,8,37,27,6,6,6,7,6,1
+466|At this moment it is fourteen minutes to eight and the sentence you are reading contains|7,1,3,4,46,8,6,11,18,1,1,3,4,25,16,1,1,12,33,27,7,8,4,5,6,1
+669|It is nine minutes past eleven and the sentence you are reading has|7,1,2,4,36,5,3,8,16,1,1,2,2,23,14,2,1,10,36,24,6,6,7,7,6,1
+676|At this moment it is sixteen minutes past eleven and this sentence is made of|6,1,2,4,37,8,4,9,20,1,1,2,5,23,14,2,1,7,36,28,5,8,7,5,6,1
+654|At this moment it is six minutes to eleven and the sentence you are reading is made of|7,1,2,5,44,9,3,7,17,1,1,2,5,28,17,1,1,10,33,24,6,9,5,4,6,1
+307|Right now it is seven minutes past five and the sentence you are reading uses|6,1,2,4,35,8,6,8,19,1,1,1,2,24,16,2,1,10,34,24,8,7,7,5,6,1
+699|It is now twenty-one minutes to twelve and the sentence you are reading holds|5,1,2,5,43,7,4,9,14,1,1,3,2,26,17,1,1,10,30,26,5,8,8,3,7,1
+80|It is twenty minutes past one and this line contains|5,1,2,3,32,6,1,7,17,1,1,2,2,24,15,2,1,7,33,26,3,6,9,5,6,1
+602|It is now two minutes past ten and the sentence you are reading has|7,1,2,4,34,7,2,6,15,1,1,1,2,27,17,2,1,9,34,23,6,6,9,5,6,1
+259|Right now it is nineteen minutes past four and this sentence holds|4,1,2,4,39,7,3,10,14,1,1,3,2,26,16,2,1,12,34,27,7,7,8,3,5,1
+704|It is sixteen minutes to twelve and the sentence you are reading is made of|6,1,2,5,44,9,3,8,17,1,1,3,3,23,15,1,1,11,32,24,5,7,6,6,6,1
+548|It is eight minutes past nine and this sentence is built from|4,2,2,3,36,7,2,9,19,1,1,3,3,24,13,2,1,11,35,26,6,7,7,4,5,1
+21|The time is twenty-one minutes past twelve and the sentence you are reading is made of|7,1,2,5,43,8,5,9,16,1,1,2,4,24,16,2,1,10,33,28,6,7,8,4,7,1
+683|Right now it is twenty-three minutes past eleven and the sentence you are reading uses|6,1,2,4,39,7,5,8,18,1,1,2,2,29,15,2,1,10,34,26,7,6,9,4,7,1
+640|It is twenty minutes to eleven and this sentence is made of|4,1,2,4,35,10,3,8,17,1,1,2,3,21,15,1,1,8,30,25,5,6,6,4,6,1
+502|It is twenty-two minutes past eight and the sentence you are reading holds|6,1,2,5,34,7,5,8,19,1,1,2,2,24,16,2,1,8,34,26,6,7,9,5,7,1
+273|It is now twenty-seven minutes to five and this line uses|3,1,1,3,37,8,4,9,17,1,1,2,2,24,15,1,1,7,30,25,5,8,8,2,6,1
+396|Right now it is twenty-four minutes to seven and this sentence has|4,1,2,3,38,7,4,10,15,1,1,1,2,27,16,1,1,9,32,27,5,7,8,3,6,1
+464|It is now sixteen minutes to eight and the sentence you are reading uses|5,1,2,4,37,5,4,6,19,1,1,1,2,26,16,1,1,7,36,22,6,7,7,8,6,1
+208|It is now twenty-eight minutes past three and this sentence uses|4,1,2,3,34,8,3,11,15,1,1,2,2,21,15,2,1,10,30,30,5,3,9,2,6,1
+404|It is now sixteen minutes to seven and this sentence holds|3,1,2,4,39,7,3,10,15,1,1,2,2,25,16,1,1,8,32,27,4,7,8,3,5,1
+334|It is now twenty-six minutes to six and this sentence is made of|4,1,2,4,34,8,3,8,19,1,1,1,3,25,17,1,1,9,32,24,6,5,7,6,6,1
+500|Right now it is twenty minutes past eight and this sentence holds|4,1,2,4,29,6,5,9,18,1,1,2,2,24,16,2,1,8,34,27,6,3,10,6,6,1
+72|The time is twelve minutes past one and this sentence is made of|5,1,2,4,34,9,2,7,16,1,1,2,4,24,18,2,1,9,32,24,7,6,9,3,5,1
+624|It is now twenty-four minutes past ten and the sentence you are reading uses|6,1,2,4,35,6,4,6,17,1,1,1,2,26,16,2,1,9,37,24,8,6,8,7,7,1
+37|It is now twenty-three minutes to one and the sentence you are reading is built from|5,2,2,4,45,7,4,9,16,1,1,3,3,27,17,1,1,12,32,28,6,8,9,3,7,1
+387|It is twenty-seven minutes past six and the sentence you are reading is made of|7,1,2,5,44,10,2,6,14,1,1,1,3,27,15,2,1,10,33,25,5,9,7,3,7,1
+460|At this moment it is twenty minutes to eight and this line is built from|4,2,1,3,35,7,2,13,20,1,1,3,5,20,14,1,1,13,30,33,5,6,6,3,7,1
+559|The time is nineteen minutes past nine and the sentence you are reading uses|6,1,2,4,43,6,3,8,16,1,1,2,3,25,14,2,1,11,37,24,7,6,6,7,6,1
+380|It is now twenty minutes past six and the sentence you are reading holds|6,1,2,5,34,7,5,8,18,1,1,2,2,22,16,2,1,7,34,26,5,8,10,5,7,1
+370|It is now ten minutes past six and the sentence you are reading holds|6,1,2,5,32,6,3,7,19,1,1,2,2,24,16,2,1,8,35,24,5,6,9,7,6,1
+477|It is now three minutes to eight and the sentence you are reading contains|6,1,3,4,35,6,4,8,19,1,1,1,2,26,17,1,1,10,32,24,6,5,6,7,6,1
+302|It is now two minutes past five and the sentence you are reading uses|6,1,2,4,36,6,3,7,17,1,1,1,2,24,15,2,1,9,37,23,6,6,8,7,6,1
+618|It is now eighteen minutes past ten and the sentence you are reading uses|6,1,2,4,37,8,6,8,19,1,1,1,2,25,15,2,1,8,34,24,7,6,7,5,6,1
+232|Right now it is eight minutes to four and this line uses|3,1,1,3,37,8,6,10,18,1,1,2,2,24,15,1,1,7,29,25,5,7,8,2,5,1
+347|Right now it is thirteen minutes to six and the sentence you are reading is made of|6,1,2,5,39,7,4,8,20,1,1,1,3,29,16,1,1,10,31,24,5,7,6,5,7,1
+276|It is now twenty-four minutes to five and this line is made of|4,1,1,4,37,8,3,8,19,1,1,2,3,29,16,1,1,9,29,23,6,5,7,4,6,1
+680|Right now it is twenty minutes past eleven and the sentence you are reading uses|6,1,2,4,35,7,4,6,19,1,1,2,2,28,15,2,1,9,36,24,7,6,9,6,7,1
+578|Right now it is twenty-two minutes to ten and this sentence is made of|4,1,2,4,37,7,5,9,18,1,1,1,3,26,17,1,1,8,32,26,5,7,8,4,6,1
+153|At this moment it is twenty-seven minutes to three and this sentence holds|4,1,2,4,43,7,2,11,13,1,1,4,4,25,17,1,1,12,33,29,6,8,7,3,6,1
+17|Right now it is seventeen minutes past twelve and this sentence holds|4,1,2,4,36,9,3,9,17,1,1,3,2,25,15,2,1,10,34,26,6,7,8,4,5,1
+274|At this moment it is twenty-six minutes to five and this sentence holds|4,1,2,4,33,7,4,10,18,1,1,2,4,22,17,1,1,8,35,28,6,6,7,6,6,1
+603|The time is three minutes past ten and the sentence you are reading contains|7,1,3,4,45,9,3,10,15,1,1,2,3,25,14,2,1,12,31,28,5,7,6,3,6,1
+309|Right now it is nine minutes past five and this sentence holds|4,1,2,4,33,8,5,10,18,1,1,2,2,24,17,2,1,8,31,26,5,7,9,2,5,1
+61|It is one minute past one and this line is made of|5,1,1,4,37,9,3,8,18,1,1,2,3,25,15,2,1,7,29,21,4,6,6,3,5,1
+575|It is now twenty-five minutes to ten and the sentence you are reading is made of|6,1,2,5,45,10,6,8,18,1,1,1,3,28,15,1,1,7,29,25,4,8,7,3,7,1
+648|It is twelve minutes to eleven and the sentence you are reading contains|6,1,3,4,41,7,3,8,15,1,1,4,2,23,16,1,1,12,33,24,6,6,6,7,6,1
+41|It is nineteen minutes to one and the sentence you are reading is made of|6,1,2,5,40,8,4,6,17,1,1,1,3,26,17,1,1,8,31,20,5,7,4,5,6,1
+352|Right now it is eight minutes to six and this line is made of|4,1,1,4,37,8,4,10,17,1,1,3,3,22,16,1,1,11,30,23,6,7,5,4,5,1
+468|It is now twelve minutes to eight and this line is made of|4,1,1,4,39,9,4,9,19,1,1,3,3,28,15,1,1,8,27,23,5,6,7,2,5,1
+504|At this moment it is twenty-four minutes past eight and the sentence you are reading contains|8,1,3,4,45,8,6,13,18,1,1,1,4,26,17,2,1,14,33,32,7,7,5,3,7,1
+162|It is eighteen minutes to three and this line has|4,1,1,3,34,8,5,10,17,1,1,2,2,21,16,1,1,8,28,24,6,5,6,4,5,1
+459|It is twenty-one minutes to eight and this sentence holds|3,1,2,4,34,7,3,9,16,1,1,2,2,25,18,1,1,9,31,24,6,5,7,4,6,1
+553|It is now thirteen minutes past nine and the sentence you are reading has|7,1,2,4,38,7,4,9,17,1,1,1,2,28,15,2,1,10,33,25,6,6,7,4,6,1
+219|At this moment it is twenty-one minutes to four and this line is built from|4,2,1,3,40,7,3,9,17,1,1,3,5,27,17,1,1,9,32,28,5,8,7,2,6,1
+687|It is twenty-seven minutes past eleven and this sentence uses|4,1,2,3,34,9,2,6,16,1,1,2,2,24,15,2,1,8,35,25,7,7,9,4,6,1
+91|Right now it is twenty-nine minutes to two and this sentence is built from|3,2,2,3,38,6,3,12,19,1,1,3,3,25,17,1,1,14,31,32,6,4,9,4,6,1
+46|The time is fourteen minutes to one and this sentence is built from|3,2,2,3,39,7,2,9,17,1,1,2,4,25,16,1,1,10,33,28,6,6,7,4,5,1
+79|The time is nineteen minutes past one and this sentence has|5,1,2,3,41,7,2,9,14,1,1,1,3,26,16,2,1,8,32,25,4,7,7,3,5,1
+626|At this moment it is twenty-six minutes past ten and this sentence holds|5,1,2,4,36,7,3,9,19,1,1,2,4,26,14,2,1,7,37,28,5,8,7,5,6,1
+111|Right now it is nine minutes to two and this sentence contains|4,1,3,3,35,7,3,9,18,1,1,1,2,27,16,1,1,10,30,24,5,6,6,4,5,1
+138|It is eighteen minutes past two and this line holds|4,1,1,4,35,7,2,9,14,1,1,3,2,23,17,2,1,10,31,24,6,6,7,3,5,1
+340|It is now twenty minutes to six and the sentence you are reading uses|5,1,2,4,39,6,3,7,17,1,1,1,2,28,15,1,1,9,34,23,6,6,7,6,7,1
+601|It is now one minute past ten and this line has|5,1,1,3,32,7,2,8,16,1,1,2,2,23,15,2,1,6,29,26,3,5,10,4,5,1
+582|The time is eighteen minutes to ten and this sentence uses|3,1,2,3,45,8,4,11,14,1,1,2,3,23,14,1,1,10,29,28,6,5,6,3,5,1
+343|It is now seventeen minutes to six and the sentence you are reading uses|5,1,2,4,38,5,4,6,19,1,1,1,2,27,16,1,1,7,36,21,6,7,6,8,6,1
+348|It is twelve minutes to six and this sentence holds|3,1,2,4,37,8,2,9,15,1,1,3,2,24,16,1,1,9,31,24,5,7,7,3,5,1
+384|The time is twenty-four minutes past six and this sentence is made of|5,1,2,4,34,9,2,7,18,1,1,1,4,24,16,2,1,9,35,23,7,6,7,6,6,1
+117|The time is three minutes to two and this sentence contains|4,1,3,3,40,9,2,9,16,1,1,1,3,27,15,1,1,9,28,25,4,5,6,3,5,1
+85|The time is twenty-five minutes past one and the sentence you are reading has|7,1,2,4,42,8,4,9,15,1,1,1,3,27,16,2,1,9,32,26,5,7,8,3,7,1
+674|The time is fourteen minutes past eleven and the sentence you are reading uses|6,1,2,4,40,8,3,7,14,1,1,2,3,22,15,2,1,10,36,25,7,6,7,6,6,1
+256|It is now sixteen minutes past four and the sentence you are reading contains|7,1,3,4,39,7,5,8,18,1,1,1,2,28,16,2,1,10,34,24,7,7,6,5,6,1
+35|It is twenty-five minutes to one and the sentence you are reading is built from|5,2,2,4,46,9,3,8,17,1,1,3,3,27,15,1,1,11,32,26,5,9,7,3,7,1
+146|At this moment it is twenty-six minutes past two and the sentence you are reading holds|7,1,2,5,41,7,5,8,16,1,1,2,4,26,17,2,1,7,37,28,5,10,8,4,7,1
+122|It is now two minutes past two and the sentence you are reading has|7,1,2,4,37,6,3,8,14,1,1,1,2,25,17,2,1,10,33,25,6,7,9,4,6,1
+426|At this moment it is six minutes past seven and this sentence uses|5,1,2,3,36,8,2,7,19,1,1,1,4,25,14,2,1,7,37,24,6,9,6,5,5,1
+492|The time is twelve minutes past eight and the sentence you are reading holds|6,1,2,5,41,9,3,9,16,1,1,3,3,24,15,2,1,10,32,25,5,7,7,4,6,1
+573|Right now it is twenty-seven minutes to ten and this sentence is made of|4,1,2,4,38,7,5,9,19,1,1,1,3,28,16,1,1,8,32,26,5,7,7,4,6,1
+420|Right now it is seven o'clock and the sentence you are reading is built from|5,2,4,4,34,9,5,7,18,1,2,4,2,25,19,1,1,11,30,22,7,8,9,2,6,1
+715|At this moment it is five minutes to twelve and the sentence you are reading uses|6,1,2,4,36,8,4,7,18,1,1,2,4,24,17,1,1,10,35,24,9,7,6,6,6,1
+581|At this moment it is nineteen minutes to ten and this sentence holds|4,1,2,4,38,7,3,10,17,1,1,2,4,27,16,1,1,9,33,28,6,6,5,4,5,1
+1|At this moment it is one minute past twelve and this line holds|5,1,1,4,35,9,2,8,17,1,1,4,4,23,16,2,1,7,30,25,5,10,7,2,5,1
+24|It is now twenty-four minutes past twelve and the sentence you are reading uses|6,1,2,4,43,7,3,7,12,1,1,5,2,23,16,2,1,12,34,26,8,9,11,4,7,1
+99|The time is twenty-one minutes to two and this sentence is made of|4,1,2,4,37,8,3,8,16,1,1,1,4,27,19,1,1,9,31,24,7,5,6,4,6,1
+305|Right now it is five minutes past five and the sentence you are reading uses|6,1,2,4,34,6,4,6,19,1,1,1,2,26,16,2,1,9,37,22,7,7,8,7,6,1
+639|At this moment it is twenty-one minutes to eleven and the sentence you are reading uses|6,1,2,4,43,6,4,7,16,1,1,2,4,28,17,1,1,9,37,25,7,8,6,6,7,1
+532|Right now it is eight minutes to nine and the sentence you are reading contains|6,1,3,4,34,6,5,8,20,1,1,1,2,29,17,1,1,10,31,24,6,5,6,6,7,1
+100|It is twenty minutes to two and this line contains|4,1,2,3,32,7,1,6,15,1,1,2,2,25,17,1,1,7,30,25,4,7,9,3,6,1
+338|It is now twenty-two minutes to six and this line holds|3,1,1,4,34,7,3,9,19,1,1,3,2,26,16,1,1,8,29,24,5,5,8,5,6,1
+398|At this moment it is twenty-two minutes to seven and this line holds|4,1,1,4,35,7,2,9,18,1,1,3,4,26,17,1,1,9,33,24,6,7,6,5,6,1
+241|At this moment it is one minute past four and the sentence you are reading uses|7,1,2,4,39,6,3,7,16,1,1,1,4,27,16,2,1,10,37,24,8,7,5,6,6,1
+472|The time is eight minutes to eight and the sentence you are reading uses|5,1,2,4,41,7,6,9,18,1,1,1,3,25,17,1,1,8,31,21,6,6,4,5,6,1
+336|Right now it is twenty-four minutes to six and this sentence has|4,1,2,3,35,7,3,9,19,1,1,1,2,28,16,1,1,9,31,24,5,6,7,5,6,1
+432|Right now it is twelve minutes past seven and this sentence has|5,1,2,3,35,8,4,10,16,1,1,2,2,23,15,2,1,8,31,29,4,7,10,2,5,1
+102|At this moment it is eighteen minutes to two and this line uses|4,1,1,3,36,7,3,9,18,1,1,2,4,25,17,1,1,9,32,24,7,6,6,4,5,1
+296|Right now it is four minutes to five and this line has|4,1,1,3,34,8,3,9,17,1,1,2,2,25,16,1,1,10,29,23,6,6,7,4,5,1
+265|It is twenty-five minutes past four and the sentence you are reading uses|6,1,2,4,37,10,3,6,15,1,1,2,2,24,16,2,1,11,34,25,9,7,8,4,7,1
+20|At this moment it is twenty minutes past twelve and the sentence you are reading uses|7,1,2,4,40,7,4,6,14,1,1,2,4,29,17,2,1,9,35,27,8,8,9,2,7,1
+558|It is eighteen minutes past nine and the sentence you are reading is made of|7,1,2,5,43,6,3,9,19,1,1,1,3,27,13,2,1,10,32,25,3,6,6,5,6,1
+101|It is nineteen minutes to two and this line contains|4,1,2,3,35,7,2,5,17,1,1,2,2,29,17,1,1,5,29,26,4,8,10,2,5,1
+453|It is now twenty-seven minutes to eight and this line is built from|3,2,1,3,42,8,3,10,15,1,1,4,3,24,16,1,1,11,31,27,5,7,7,3,6,1
+237|The time is three minutes to four and the sentence you are reading is made of|6,1,2,5,39,6,2,7,19,1,1,1,4,27,16,1,1,9,33,22,5,6,6,7,6,1
+664|It is now four minutes past eleven and this sentence has|5,1,2,3,35,8,3,10,16,1,1,2,2,22,15,2,1,8,31,27,4,6,9,3,5,1
+363|The time is three minutes past six and the sentence you are reading is made of|7,1,2,5,41,10,2,7,15,1,1,1,4,23,16,2,1,10,33,24,5,7,6,5,6,1
+388|Right now it is twenty-eight minutes past six and this sentence holds|4,1,2,4,32,7,5,9,17,1,1,2,2,24,17,2,1,8,35,28,6,7,10,4,6,1
+324|It is now twenty-four minutes past five and the sentence you are reading uses|6,1,2,4,36,8,5,7,19,1,1,1,2,26,16,2,1,9,34,24,8,7,8,5,7,1
+378|Right now it is eighteen minutes past six and this sentence has|5,1,2,3,39,5,3,11,19,1,1,3,2,26,12,2,1,9,32,26,3,7,9,4,5,1
+421|It is one minute past seven and this sentence is made of|5,1,2,4,34,8,3,8,16,1,1,1,3,22,17,2,1,9,32,24,6,6,7,4,5,1
+440|The time is twenty minutes past seven and this line uses|4,1,1,3,34,6,2,9,17,1,1,2,3,22,14,2,1,9,33,26,6,5,8,5,6,1
+239|It is one minute to four and the sentence you are reading holds|5,1,2,5,35,7,4,8,16,1,1,2,2,23,18,1,1,9,30,22,6,7,7,4,6,1
+144|At this moment it is twenty-four minutes past two and this sentence has|6,1,2,3,32,6,2,9,19,1,1,1,4,27,16,2,1,8,33,29,5,4,9,5,6,1
+708|It is twelve minutes to twelve and this line has|4,1,1,3,36,7,4,10,16,1,1,4,2,20,13,1,1,8,28,25,5,8,7,3,5,1
+587|It is thirteen minutes to ten and this line is made of|4,1,1,4,38,9,3,10,18,1,1,2,3,23,14,1,1,10,26,26,5,5,5,3,5,1
+350|Right now it is ten minutes to six and the sentence you are reading uses|5,1,2,4,35,6,4,6,19,1,1,1,2,28,17,1,1,9,34,21,7,6,6,7,6,1
+310|Right now it is ten minutes past five and this sentence holds|4,1,2,4,32,7,3,9,16,1,1,2,2,24,17,2,1,9,32,28,5,6,10,3,5,1
+644|It is now sixteen minutes to eleven and this line has|4,1,1,3,38,8,4,9,18,1,1,3,2,27,15,1,1,7,29,21,5,6,6,4,5,1
+441|The time is twenty-one minutes past seven and this sentence is made of|5,1,2,4,35,8,4,8,18,1,1,1,4,22,16,2,1,7,36,24,6,7,7,6,6,1
+399|At this moment it is twenty-one minutes to seven and this sentence has|5,1,2,3,36,8,3,10,19,1,1,1,4,25,15,1,1,7,32,28,4,6,6,5,6,1
+164|At this moment it is sixteen minutes to three and this sentence holds|4,1,2,4,38,7,3,11,17,1,1,3,4,22,16,1,1,10,34,28,6,6,5,6,5,1
+550|It is ten minutes past nine and this line holds|4,1,1,4,34,7,2,8,14,1,1,3,2,25,17,2,1,9,31,23,6,7,7,2,5,1
+670|At this moment it is ten minutes past eleven and the sentence you are reading is built from|7,2,2,4,42,7,4,7,16,1,1,3,5,27,16,2,1,10,38,28,7,9,7,4,6,1
+427|It is now seven minutes past seven and the sentence you are reading is made of|7,1,2,5,42,9,3,7,15,1,1,1,3,26,16,2,1,10,34,23,5,8,7,4,6,1
+166|The time is fourteen minutes to three and the sentence you are reading is built from|5,2,2,4,39,8,4,9,19,1,1,2,4,30,18,1,1,13,29,27,9,4,7,2,6,1
+484|It is four minutes past eight and the sentence you are reading contains|7,1,3,4,36,9,4,8,19,1,1,2,2,25,15,2,1,11,33,24,7,6,6,5,6,1
+173|At this moment it is seven minutes to three and this line holds|4,1,1,4,38,10,4,10,14,1,1,3,4,25,18,1,1,10,27,25,8,7,4,1,5,1
+344|It is now sixteen minutes to six and this sentence is made of|4,1,2,4,36,8,3,9,18,1,1,1,3,24,17,1,1,10,31,23,6,4,5,6,5,1
+23|It is now twenty-three minutes past twelve and this line holds|4,1,1,4,30,6,1,7,16,1,1,4,2,24,17,2,1,9,32,23,6,5,9,6,6,1
+514|At this moment it is twenty-six minutes to nine and the sentence you are reading holds|6,1,2,5,43,7,3,9,18,1,1,3,4,29,16,1,1,11,34,24,6,7,5,6,7,1
+245|At this moment it is five minutes past four and this line uses|5,1,1,3,39,8,3,11,18,1,1,3,4,22,14,2,1,10,31,26,6,7,5,3,5,1
+201|It is now twenty-one minutes past three and the sentence you are reading holds|6,1,2,5,38,6,4,8,17,1,1,2,2,29,17,2,1,9,34,25,6,7,9,4,7,1
+509|It is now twenty-nine minutes past eight and this sentence uses|4,1,2,3,35,6,3,9,19,1,1,1,2,27,14,2,1,9,33,26,6,4,8,5,6,1
+681|It is twenty-one minutes past eleven and the sentence you are reading holds|6,1,2,5,43,7,4,9,14,1,1,3,2,25,16,2,1,10,32,27,5,8,8,3,7,1
+290|It is now ten minutes to five and this line contains|4,1,2,3,34,8,4,8,19,1,1,2,2,26,16,1,1,7,29,25,5,7,8,3,5,1
+169|Right now it is eleven minutes to three and this line has|4,1,1,3,39,8,4,10,16,1,1,3,2,27,15,1,1,9,28,24,5,7,7,2,5,1
+73|It is thirteen minutes past one and the sentence you are reading uses|6,1,2,4,37,8,4,8,17,1,1,1,2,23,15,2,1,10,34,25,7,6,6,5,6,1
+362|It is two minutes past six and the sentence you are reading has|7,1,2,4,38,6,3,9,16,1,1,1,2,23,14,2,1,10,33,25,5,7,7,5,6,1
+407|Right now it is thirteen minutes to seven and the sentence you are reading uses|5,1,2,4,41,7,5,8,17,1,1,1,2,26,17,1,1,10,33,24,6,8,6,5,6,1
+55|At this moment it is five minutes to one and the sentence you are reading uses|6,1,2,4,36,7,4,7,19,1,1,1,4,27,18,1,1,9,34,22,8,6,5,6,6,1
+619|At this moment it is nineteen minutes past ten and this line has|6,1,1,3,38,7,3,11,17,1,1,3,4,24,14,2,1,10,32,28,6,6,5,4,5,1
+430|It is ten minutes past seven and the sentence you are reading uses|6,1,2,4,37,4,3,8,16,1,1,1,2,23,13,2,1,10,37,25,6,6,6,7,6,1
+613|At this moment it is thirteen minutes past ten and this sentence uses|5,1,2,3,43,7,2,11,14,1,1,3,4,22,16,2,1,11,33,31,5,8,7,2,5,1
+677|It is now seventeen minutes past eleven and this sentence has|5,1,2,3,41,7,2,9,14,1,1,2,2,26,15,2,1,8,33,26,3,7,9,3,5,1
+627|It is now twenty-seven minutes past ten and this sentence uses|4,1,2,3,37,7,2,6,14,1,1,1,2,27,15,2,1,7,37,25,6,8,9,4,6,1
+77|It is now seventeen minutes past one and the sentence you are reading holds|6,1,2,5,34,6,5,8,19,1,1,2,2,24,17,2,1,8,36,24,6,6,8,7,6,1
+471|The time is nine minutes to eight and this sentence uses|3,1,2,3,43,7,2,9,16,1,1,1,3,29,14,1,1,9,29,24,5,5,6,3,5,1
+143|It is now twenty-three minutes past two and this line is made of|5,1,1,4,34,7,2,8,16,1,1,2,3,23,17,2,1,9,32,27,5,6,10,4,6,1
+525|It is now a quarter to nine and this line contains|6,1,2,3,35,7,3,8,17,1,1,2,1,27,15,1,2,9,29,24,4,6,8,3,5,1
+242|Right now it is two minutes past four and this sentence uses|4,1,2,3,31,8,4,9,15,1,1,1,2,24,18,2,1,10,30,26,7,3,9,2,5,1
+312|At this moment it is twelve minutes past five and this sentence holds|5,1,2,4,36,10,2,9,17,1,1,3,4,24,15,2,1,9,34,27,6,8,7,3,5,1
+645|The time is a quarter to eleven and this sentence is made of|6,1,2,4,36,9,1,6,15,1,1,2,3,24,17,1,2,9,31,22,5,7,7,4,5,1
+397|Right now it is twenty-three minutes to seven and this line contains|4,1,2,3,31,6,5,10,17,1,1,2,2,24,18,1,1,10,30,28,6,4,8,4,6,1
+368|The time is eight minutes past six and this sentence is made of|5,1,2,4,32,9,4,8,19,1,1,1,4,22,17,2,1,7,32,25,6,6,8,4,5,1
+510|It is now half past eight and this line is built from|5,2,1,3,31,9,3,9,17,1,1,4,2,24,16,2,1,10,29,24,6,4,8,3,5,1
+337|It is twenty-three minutes to six and the sentence you are reading is made of|6,1,2,5,40,8,4,8,17,1,1,1,3,23,16,1,1,10,31,24,5,6,5,6,7,1
+408|At this moment it is twelve minutes to seven and this sentence holds|4,1,2,4,39,7,2,9,14,1,1,3,4,27,17,1,1,10,34,26,7,8,6,3,5,1
+261|The time is twenty-one minutes past four and this sentence contains|5,1,3,3,43,7,1,10,13,1,1,2,3,27,15,2,1,11,32,29,4,6,7,3,6,1
+661|It is now one minute past eleven and this line holds|4,1,1,4,34,7,3,7,14,1,1,4,2,28,19,2,1,8,29,22,7,6,9,2,5,1
+118|It is now two minutes to two and this sentence is made of|4,1,2,4,31,6,3,8,14,1,1,2,3,23,20,1,1,9,29,28,6,2,12,4,6,1
+126|Right now it is six minutes past two and the sentence you are reading has|7,1,2,4,35,7,5,9,18,1,1,1,2,24,16,2,1,10,33,24,6,7,8,5,6,1
+449|Right now it is twenty-nine minutes past seven and the sentence you are reading uses|6,1,2,4,34,6,6,8,21,1,1,1,2,27,15,2,1,8,36,26,6,5,9,7,8,1
+413|It is now seven minutes to seven and the sentence you are reading has|6,1,2,4,35,6,4,7,17,1,1,1,2,24,16,1,1,8,35,20,6,8,6,7,6,1
+389|It is twenty-nine minutes past six and the sentence you are reading has|7,1,2,4,36,5,4,8,18,1,1,1,2,26,14,2,1,9,36,23,6,6,7,7,7,1
+288|At this moment it is twelve minutes to five and this sentence uses|4,1,2,3,38,8,3,10,17,1,1,2,4,24,15,1,1,9,32,29,6,6,7,3,5,1
+267|It is twenty-seven minutes past four and this line uses|4,1,1,3,33,6,2,8,14,1,1,2,2,22,16,2,1,10,33,27,7,5,9,4,6,1
+706|It is now fourteen minutes to twelve and the sentence you are reading has|6,1,2,4,36,6,4,8,16,1,1,2,2,23,17,1,1,10,34,25,7,6,8,7,6,1
+382|It is twenty-two minutes past six and the sentence you are reading holds|6,1,2,5,34,7,2,5,17,1,1,2,2,24,16,2,1,7,36,25,5,9,10,6,7,1
+349|It is now eleven minutes to six and the sentence you are reading uses|5,1,2,4,38,7,4,8,19,1,1,2,2,25,15,1,1,9,33,23,6,6,7,6,6,1
+608|It is eight minutes past ten and the sentence you are reading holds|6,1,2,5,32,6,4,7,18,1,1,2,2,22,16,2,1,7,35,24,5,7,9,6,6,1
+450|It is now half past seven and this line holds|5,1,1,4,33,9,3,9,14,1,1,4,1,24,16,2,1,8,28,20,5,7,7,2,5,1
+447|The time is twenty-seven minutes past seven and this sentence is built from|4,2,2,3,35,6,2,7,19,1,1,2,4,26,14,2,1,8,39,27,6,7,9,6,6,1
+278|It is now twenty-two minutes to five and the sentence you are reading is built from|5,2,2,4,40,8,5,7,17,1,1,2,3,26,18,1,1,8,31,27,5,9,10,2,7,1
+395|It is now twenty-five minutes to seven and the sentence you are reading is built from|5,2,2,4,43,8,5,9,19,1,1,3,3,26,16,1,1,11,32,27,6,8,8,4,7,1
+491|The time is eleven minutes past eight and the sentence you are reading is made of|7,1,2,5,45,11,3,7,15,1,1,4,4,24,16,2,1,11,33,22,7,9,6,4,6,1
+32|It is twenty-eight minutes to one and the sentence you are reading has|6,1,2,4,37,5,4,8,17,1,1,1,2,26,16,1,1,9,34,23,6,6,6,7,7,1
+179|It is now one minute to three and this line contains|4,1,2,3,34,7,4,9,17,1,1,2,2,26,18,1,1,9,28,24,6,5,8,3,5,1
+121|At this moment it is one minute past two and this sentence uses|5,1,2,3,36,8,2,7,17,1,1,1,4,24,16,2,1,7,35,25,6,9,7,4,5,1
+610|It is now ten minutes past ten and this line uses|4,1,1,3,34,7,3,8,14,1,1,2,2,24,17,2,1,9,31,25,7,6,8,2,5,1
+271|The time is twenty-nine minutes to five and the sentence you are reading is built from|5,2,2,4,45,10,4,8,18,1,1,3,4,27,16,1,1,11,31,25,7,9,6,3,7,1
+127|It is seven minutes past two and this sentence uses|4,1,2,3,37,7,2,9,15,1,1,1,2,23,14,2,1,9,33,26,5,6,8,3,5,1
+282|The time is eighteen minutes to five and the sentence you are reading holds|5,1,2,5,43,10,4,9,18,1,1,2,3,27,15,1,1,9,29,23,5,6,6,4,6,1
+125|The time is five minutes past two and this line is made of|5,1,1,4,36,9,2,7,17,1,1,2,4,24,17,2,1,7,31,23,5,9,8,2,5,1
+606|It is now six minutes past ten and the sentence you are reading holds|6,1,2,5,32,6,3,7,19,1,1,2,2,24,16,2,1,8,35,24,5,6,9,7,6,1
+298|It is now two minutes to five and this sentence has|4,1,2,3,35,9,4,8,17,1,1,1,2,25,17,1,1,6,28,24,5,8,9,2,5,1
+700|It is twenty minutes to twelve and the sentence you are reading has|6,1,2,4,34,6,2,6,14,1,1,2,2,24,17,1,1,10,33,25,7,6,9,6,7,1
+423|It is now three minutes past seven and this sentence holds|4,1,2,4,31,7,2,8,14,1,1,2,2,24,19,2,1,9,32,26,6,5,10,3,5,1
+461|It is now nineteen minutes to eight and the sentence you are reading uses|5,1,2,4,42,6,4,7,16,1,1,1,2,28,17,1,1,9,33,23,6,7,7,5,6,1
+142|At this moment it is twenty-two minutes past two and this line uses|5,1,1,3,34,6,2,7,17,1,1,2,4,24,16,2,1,7,37,27,6,8,9,5,6,1
+27|It is now twenty-seven minutes past twelve and this sentence is made of|5,1,2,4,34,8,4,9,18,1,1,2,3,23,16,2,1,9,32,28,6,5,10,4,6,1
+490|It is ten minutes past eight and this sentence has|5,1,2,3,36,5,4,12,17,1,1,2,2,21,13,2,1,8,31,29,3,6,8,3,5,1
+243|It is three minutes past four and this sentence has|5,1,2,3,35,7,1,10,15,1,1,1,2,22,13,2,1,9,30,26,3,6,7,3,5,1
+684|It is twenty-four minutes past eleven and this line holds|4,1,1,4,34,8,3,9,14,1,1,5,2,22,17,2,1,11,30,24,8,6,7,3,6,1
+538|The time is two minutes to nine and this sentence is made of|4,1,2,4,39,7,2,7,16,1,1,1,4,29,18,1,1,7,31,21,5,7,6,3,5,1
+199|It is nineteen minutes past three and this sentence holds|4,1,2,4,32,7,2,8,16,1,1,2,2,24,17,2,1,9,33,26,6,5,9,4,5,1
+425|It is now five minutes past seven and the sentence you are reading is built from|6,2,2,4,41,9,3,7,17,1,1,3,3,25,16,2,1,12,35,24,7,9,8,4,6,1
+158|It is now twenty-two minutes to three and this line is made of|4,1,1,4,36,8,5,10,19,1,1,2,3,23,16,1,1,8,28,27,5,5,8,4,6,1
+170|It is now ten minutes to three and the sentence you are reading contains|6,1,3,4,39,5,3,8,17,1,1,2,2,27,16,1,1,11,34,24,6,6,6,7,6,1
+377|At this moment it is seventeen minutes past six and the sentence you are reading has|8,1,2,4,34,9,4,8,20,1,1,1,4,26,15,2,1,9,35,25,7,6,6,6,7,1
+632|The time is twenty-eight minutes to eleven and the sentence you are reading holds|5,1,2,5,44,9,4,9,16,1,1,4,3,26,16,1,1,11,30,23,7,8,5,4,7,1
+52|The time is eight minutes to one and this line is made of|4,1,1,4,37,9,4,8,18,1,1,2,4,25,16,1,1,7,29,20,6,7,5,3,5,1
+131|It is now eleven minutes past two and the sentence you are reading has|7,1,2,4,33,7,2,6,15,1,1,2,2,24,17,2,1,9,35,24,6,6,10,6,6,1
+285|Right now it is a quarter to five and this sentence is built from|5,2,2,3,36,8,3,9,19,1,1,3,2,24,14,1,2,12,29,29,5,6,10,3,5,1
+668|At this moment it is eight minutes past eleven and the sentence you are reading uses|7,1,2,4,41,7,5,7,17,1,1,2,4,26,16,2,1,8,38,24,7,9,6,5,6,1
+617|It is seventeen minutes past ten and this line contains|5,1,2,3,34,7,4,8,17,1,1,2,2,24,16,2,1,7,32,28,5,8,9,2,5,1
+379|Right now it is nineteen minutes past six and the sentence you are reading uses|6,1,2,4,34,8,5,7,20,1,1,1,2,26,15,2,1,9,35,24,7,6,8,6,7,1
+593|Right now it is seven minutes to ten and this line has|4,1,1,3,35,7,2,9,16,1,1,2,2,26,15,1,1,9,30,23,4,7,7,3,5,1
+254|At this moment it is fourteen minutes past four and this line has|6,1,1,3,34,9,2,9,17,1,1,3,4,24,17,2,1,11,32,25,8,6,6,4,5,1
+260|It is twenty minutes past four and this line is built from|4,2,1,3,31,7,3,9,16,1,1,4,3,20,16,2,1,12,32,27,8,4,8,4,6,1
+175|It is now five minutes to three and this line has|4,1,1,3,32,6,2,8,17,1,1,2,2,22,16,1,1,6,29,25,3,6,10,5,5,1
+392|It is now twenty-eight minutes to seven and this line contains|4,1,2,3,32,6,4,8,19,1,1,2,2,27,18,1,1,7,31,25,5,6,9,4,6,1
+294|It is six minutes to five and this line uses|3,1,1,3,31,5,1,6,17,1,1,2,2,21,16,1,1,6,32,20,4,6,6,7,5,1
+513|At this moment it is twenty-seven minutes to nine and this line is made of|5,1,1,4,38,8,3,9,20,1,1,2,5,29,15,1,1,7,31,26,4,7,6,3,7,1
+458|The time is twenty-two minutes to eight and the sentence you are reading has|6,1,2,4,42,8,4,9,15,1,1,1,3,27,16,1,1,9,30,25,5,7,7,3,7,1
+590|The time is ten minutes to ten and this sentence contains|4,1,3,3,45,9,3,11,14,1,1,3,3,24,14,1,1,12,28,28,6,6,5,3,5,1
+536|At this moment it is four minutes to nine and the sentence you are reading holds|6,1,2,5,35,8,5,9,20,1,1,2,4,25,17,1,1,8,32,26,6,8,7,4,7,1
+235|It is five minutes to four and this line holds|3,1,1,4,30,8,4,9,17,1,1,3,2,20,16,1,1,8,28,22,6,5,6,4,5,1
+220|It is twenty minutes to four and this sentence contains|4,1,3,3,33,6,2,8,17,1,1,1,2,24,16,1,1,9,32,26,5,5,7,6,6,1
+90|It is half past one and this sentence contains|6,1,3,3,36,7,1,9,15,1,1,2,1,29,14,2,1,9,29,23,3,3,6,4,5,1
+419|It is one minute to seven and this line is made of|4,1,1,4,35,8,4,8,17,1,1,2,3,23,17,1,1,8,29,22,6,6,6,4,5,1
+620|It is now twenty minutes past ten and the sentence you are reading uses|6,1,2,4,36,7,4,6,16,1,1,1,2,25,15,2,1,8,37,24,7,7,8,6,7,1
+605|At this moment it is five minutes past ten and this line contains|6,1,2,3,29,8,3,8,20,1,1,2,4,26,15,2,1,7,32,29,5,4,9,4,6,1
+358|At this moment it is two minutes to six and this sentence uses|4,1,2,3,35,8,3,9,18,1,1,1,4,24,17,1,1,9,32,25,7,6,6,4,5,1
+13|It is thirteen minutes past twelve and the sentence you are reading uses|6,1,2,4,36,3,2,7,19,1,1,2,2,26,13,2,1,9,37,26,5,6,9,7,6,1
+214|At this moment it is twenty-six minutes to four and this sentence has|5,1,2,3,37,9,3,10,18,1,1,1,4,25,15,1,1,8,32,27,5,7,6,4,6,1
+225|It is a quarter to four and this line contains|6,1,2,3,34,7,2,7,14,1,1,2,1,23,16,1,2,10,29,25,5,7,8,3,5,1
+650|At this moment it is ten minutes to eleven and the sentence you are reading uses|6,1,2,4,36,8,4,7,18,1,1,2,4,25,17,1,1,10,34,24,9,6,5,6,6,1
+229|It is now eleven minutes to four and the sentence you are reading holds|5,1,2,5,44,8,5,9,17,1,1,3,2,28,16,1,1,9,29,23,5,8,7,3,6,1
+140|It is now twenty minutes past two and the sentence you are reading uses|6,1,2,4,36,7,4,6,17,1,1,1,2,25,16,2,1,8,35,24,7,8,9,5,7,1
+249|At this moment it is nine minutes past four and this line contains|6,1,2,3,25,6,2,6,20,1,1,2,4,24,16,2,1,7,37,26,6,4,9,8,6,1
+293|At this moment it is seven minutes to five and this line is built from|4,2,1,3,31,8,4,10,22,1,1,3,5,20,16,1,1,8,31,28,5,6,6,5,6,1
+551|At this moment it is eleven minutes past nine and the sentence you are reading has|8,1,2,4,37,8,4,9,19,1,1,2,4,29,15,2,1,10,33,26,7,5,6,4,6,1
+560|It is now twenty minutes past nine and this sentence uses|4,1,2,3,30,7,2,6,16,1,1,1,2,24,16,2,1,8,34,24,7,5,9,5,6,1
+351|The time is nine minutes to six and this sentence has|4,1,2,3,38,8,3,10,17,1,1,1,3,26,14,1,1,9,29,24,6,5,5,4,5,1
+95|It is now twenty-five minutes to two and this sentence holds|3,1,2,4,37,7,3,10,15,1,1,2,2,25,17,1,1,8,31,28,4,6,9,3,6,1
+374|It is now fourteen minutes past six and this sentence holds|4,1,2,4,35,9,3,9,19,1,1,2,2,25,16,2,1,8,31,25,5,7,8,3,5,1
+401|It is nineteen minutes to seven and this line contains|4,1,2,3,35,7,3,8,19,1,1,2,2,26,16,1,1,8,31,24,5,7,6,4,5,1
+600|Right now it is ten o'clock and the sentence you are reading has|6,1,4,4,36,7,4,8,16,1,2,3,1,24,17,1,1,11,32,19,6,7,5,6,5,1
+393|The time is twenty-seven minutes to seven and this line is made of|4,1,1,4,36,8,2,6,17,1,1,2,4,25,17,1,1,7,34,22,6,9,7,5,6,1
+128|It is now eight minutes past two and the sentence you are reading is built from|6,2,2,4,39,7,6,11,18,1,1,3,3,24,17,2,1,14,33,28,9,4,8,4,6,1
+109|It is now eleven minutes to two and this sentence has|4,1,2,3,35,8,4,8,14,1,1,2,2,24,18,1,1,7,29,25,6,7,10,2,5,1
+266|It is now twenty-six minutes past four and the sentence you are reading uses|6,1,2,4,36,8,5,7,19,1,1,1,2,25,15,2,1,8,36,24,7,7,8,6,7,1
+258|It is now eighteen minutes past four and this sentence holds|4,1,2,4,34,8,3,9,17,1,1,2,2,25,17,2,1,9,32,25,6,6,9,3,5,1
+328|Right now it is twenty-eight minutes past five and this line uses|4,1,1,3,38,6,4,11,19,1,1,4,2,23,13,2,1,11,33,26,6,7,7,5,6,1
+418|It is two minutes to seven and the sentence you are reading is built from|5,2,2,4,34,6,3,7,19,1,1,2,3,22,16,1,1,10,35,26,6,6,8,7,6,1
+431|It is now eleven minutes past seven and this sentence contains|5,1,3,3,40,7,2,9,15,1,1,2,2,26,14,2,1,9,33,26,3,7,8,3,5,1
+268|Right now it is twenty-eight minutes past four and this sentence holds|4,1,2,4,37,9,4,10,15,1,1,3,2,25,16,2,1,11,34,27,7,7,8,3,6,1
+519|It is twenty-one minutes to nine and the sentence you are reading has|6,1,2,4,38,7,5,9,18,1,1,1,2,27,15,1,1,8,30,23,5,6,6,4,7,1
+518|At this moment it is twenty-two minutes to nine and this sentence uses|4,1,2,3,37,7,3,10,18,1,1,1,4,26,15,1,1,9,33,28,6,4,6,5,6,1
+682|Right now it is twenty-two minutes past eleven and this line holds|4,1,1,4,30,6,2,7,17,1,1,4,2,25,17,2,1,9,34,23,6,6,9,6,6,1
+2|The time is two minutes past twelve and this sentence is made of|5,1,2,4,37,9,1,6,17,1,1,2,4,25,16,2,1,7,32,24,5,9,9,3,5,1
+335|It is now twenty-five minutes to six and this line holds|3,1,1,4,35,10,3,9,19,1,1,3,2,25,15,1,1,8,28,24,5,6,7,4,6,1
+203|It is now twenty-three minutes past three and this sentence is made of|5,1,2,4,38,7,2,11,16,1,1,2,3,22,15,2,1,10,31,30,3,5,9,3,6,1
+651|It is nine minutes to eleven and the sentence you are reading uses|5,1,2,4,36,7,3,6,19,1,1,2,2,25,15,1,1,8,34,21,6,6,6,7,6,1
+216|The time is twenty-four minutes to four and this line is built from|3,2,1,3,36,7,2,9,18,1,1,4,4,22,16,1,1,11,33,25,7,6,7,6,6,1
+284|It is sixteen minutes to five and this sentence holds|3,1,2,4,36,8,3,10,18,1,1,2,2,21,15,1,1,7,31,25,3,6,6,5,5,1
+481|It is now one minute past eight and the sentence you are reading uses|6,1,2,4,36,7,4,8,19,1,1,1,2,25,15,2,1,9,33,23,6,5,7,6,6,1
+462|It is eighteen minutes to eight and the sentence you are reading uses|5,1,2,4,36,6,5,7,19,1,1,1,2,24,16,1,1,8,34,22,7,6,6,7,6,1
+596|It is now four minutes to ten and the sentence you are reading uses|5,1,2,4,38,7,5,8,19,1,1,1,2,25,16,1,1,8,31,23,6,7,6,5,6,1
+373|At this moment it is thirteen minutes past six and this sentence is built from|5,2,2,3,34,9,1,10,20,1,1,3,5,22,15,2,1,11,33,31,5,6,7,4,6,1
+625|At this moment it is twenty-five minutes past ten and this sentence uses|5,1,2,3,37,8,4,9,19,1,1,1,4,26,14,2,1,8,35,28,7,7,6,4,6,1
+71|It is now eleven minutes past one and this line holds|4,1,1,4,37,7,3,9,16,1,1,4,2,25,17,2,1,8,31,21,5,8,6,3,5,1
+149|It is twenty-nine minutes past two and this sentence uses|4,1,2,3,31,6,3,8,15,1,1,1,2,24,17,2,1,8,32,29,6,2,10,4,6,1
+356|It is now four minutes to six and this line contains|4,1,2,3,26,6,4,8,19,1,1,2,2,23,18,1,1,8,30,24,6,2,9,6,5,1
+372|It is now twelve minutes past six and the sentence you are reading holds|6,1,2,5,36,6,3,9,19,1,1,3,2,23,14,2,1,10,34,25,5,6,8,7,6,1
+659|It is one minute to eleven and this sentence contains|4,1,3,3,41,7,3,8,14,1,1,2,2,28,17,1,1,9,29,24,5,6,6,3,5,1
+394|At this moment it is twenty-six minutes to seven and this sentence holds|4,1,2,4,32,8,4,9,19,1,1,2,4,25,18,1,1,8,34,26,7,6,7,5,6,1
+97|Right now it is twenty-three minutes to two and the sentence you are reading uses|5,1,2,4,34,7,5,8,20,1,1,1,2,25,16,1,1,9,30,26,6,6,9,5,8,1
+177|The time is three minutes to three and this line is made of|4,1,1,4,36,9,2,8,16,1,1,2,4,24,17,1,1,10,29,23,7,5,6,4,5,1
+299|It is one minute to five and this line is made of|4,1,1,4,35,9,3,8,19,1,1,2,3,23,16,1,1,8,27,22,5,6,6,4,5,1
+400|At this moment it is twenty minutes to seven and this line is made of|5,1,1,4,37,8,2,7,19,1,1,2,5,27,16,1,1,7,33,24,5,9,6,4,6,1
+360|It is now six o'clock and the sentence you are reading contains|6,1,5,4,36,6,3,7,19,1,2,2,1,26,16,1,1,9,33,18,4,7,5,7,5,1
+277|It is now twenty-three minutes to five and the sentence you are reading contains|6,1,3,4,37,6,4,8,20,1,1,1,2,29,16,1,1,9,31,25,5,6,7,6,8,1
+542|It is two minutes past nine and the sentence you are reading uses|6,1,2,4,38,5,3,7,17,1,1,1,2,25,14,2,1,9,36,23,6,7,7,6,6,1
+642|It is eighteen minutes to eleven and this sentence holds|3,1,2,4,38,7,4,10,16,1,1,3,2,22,16,1,1,8,31,25,5,7,6,4,5,1
+561|At this moment it is twenty-one minutes past nine and this sentence holds|5,1,2,4,36,8,3,9,19,1,1,2,4,28,15,2,1,7,36,27,5,7,7,4,6,1
+151|It is now twenty-nine minutes to three and this sentence has|4,1,2,3,35,6,2,8,17,1,1,1,2,26,16,1,1,7,32,25,4,7,9,5,6,1
+402|Right now it is eighteen minutes to seven and the sentence you are reading is built from|5,2,2,4,42,7,6,10,19,1,1,3,3,24,16,1,1,12,33,28,6,7,8,5,6,1
+291|It is now nine minutes to five and the sentence you are reading uses|5,1,2,4,39,6,5,7,18,1,1,1,2,28,17,1,1,7,32,21,6,8,7,4,6,1
+585|It is now a quarter to ten and this sentence has|6,1,2,3,34,7,2,7,14,1,1,1,1,25,16,1,2,9,29,23,5,6,8,4,5,1
+87|At this moment it is twenty-seven minutes past one and this sentence has|6,1,2,3,35,7,3,10,19,1,1,1,4,24,14,2,1,8,35,28,5,6,6,6,6,1
+98|Right now it is twenty-two minutes to two and the sentence you are reading has|6,1,2,4,36,6,5,8,19,1,1,1,2,29,17,1,1,8,30,25,5,7,9,4,7,1
+103|Right now it is seventeen minutes to two and this sentence holds|3,1,2,4,39,5,3,10,16,1,1,2,2,29,17,1,1,9,31,27,4,6,8,3,5,1
+694|It is now twenty-six minutes to twelve and the sentence you are reading has|6,1,2,4,36,4,3,7,17,1,1,2,2,27,16,1,1,9,36,24,6,6,9,8,7,1
+327|It is now twenty-seven minutes past five and this line has|5,1,1,3,33,7,2,9,16,1,1,2,2,23,15,2,1,8,32,27,4,6,10,4,6,1
+329|It is now twenty-nine minutes past five and the sentence you are reading uses|6,1,2,4,36,7,5,8,20,1,1,1,2,25,14,2,1,8,33,26,6,7,9,5,8,1
+145|It is now twenty-five minutes past two and the sentence you are reading uses|6,1,2,4,35,7,3,6,19,1,1,1,2,26,15,2,1,8,36,24,6,6,9,7,7,1
+381|It is now twenty-one minutes past six and this sentence contains|5,1,3,3,36,7,3,9,19,1,1,1,2,29,15,2,1,8,32,27,4,5,8,4,6,1
+478|The time is two minutes to eight and this sentence is built from|3,2,2,3,39,7,2,9,16,1,1,3,4,24,16,1,1,11,34,26,7,7,7,4,5,1
+5|It is five minutes past twelve and this line is built from|4,2,1,3,36,7,3,10,17,1,1,4,3,20,13,2,1,10,31,28,5,8,7,2,5,1
+139|It is now nineteen minutes past two and the sentence you are reading holds|6,1,2,5,37,6,3,7,19,1,1,2,2,29,16,2,1,8,34,24,5,7,9,5,6,1
+354|At this moment it is six minutes to six and this sentence holds|4,1,2,4,31,7,3,10,18,1,1,2,4,22,18,1,1,9,33,25,6,4,6,6,5,1
+385|It is twenty-five minutes past six and the sentence you are reading contains|7,1,3,4,39,6,3,7,18,1,1,1,2,29,14,2,1,10,35,24,6,7,6,6,7,1
+269|Right now it is twenty-nine minutes past four and this sentence has|5,1,2,3,32,7,4,9,19,1,1,2,2,25,16,2,1,8,32,28,5,6,11,4,6,1
+190|It is ten minutes past three and this sentence holds|4,1,2,4,33,7,3,10,14,1,1,2,2,21,16,2,1,9,30,28,5,5,8,2,5,1
+547|It is seven minutes past nine and this line has|5,1,1,3,35,7,1,7,16,1,1,2,2,25,14,2,1,7,31,20,4,9,6,3,5,1
+4|It is now four minutes past twelve and this line uses|4,1,1,3,36,7,3,9,14,1,1,4,2,22,17,2,1,11,31,24,8,6,8,3,5,1
+49|It is eleven minutes to one and this line holds|3,1,1,4,39,6,3,8,14,1,1,4,2,27,17,1,1,7,29,22,5,8,7,2,5,1
+434|It is now fourteen minutes past seven and this sentence has|5,1,2,3,34,8,3,9,17,1,1,1,2,24,16,2,1,9,32,25,6,6,8,4,5,1
+230|At this moment it is ten minutes to four and the sentence you are reading holds|6,1,2,5,37,6,3,8,19,1,1,2,4,27,16,1,1,9,36,24,6,7,5,7,6,1
+531|It is nine minutes to nine and this sentence is made of|4,1,2,4,35,8,3,7,19,1,1,1,3,29,16,1,1,8,29,22,6,4,6,4,5,1
+304|The time is four minutes past five and this sentence uses|4,1,2,3,36,10,2,8,15,1,1,1,3,22,15,2,1,7,32,27,5,7,9,2,5,1
+482|It is now two minutes past eight and the sentence you are reading contains|7,1,3,4,37,6,5,8,19,1,1,1,2,28,16,2,1,9,34,24,6,7,7,5,6,1
+56|At this moment it is four minutes to one and this sentence holds|4,1,2,4,31,7,2,8,14,1,1,2,4,26,22,1,1,9,32,27,7,5,9,3,6,1
+361|Right now it is one minute past six and the sentence you are reading uses|6,1,2,4,38,7,5,8,19,1,1,1,2,27,15,2,1,9,34,23,6,7,7,5,6,1
+488|The time is eight minutes past eight and this line has|5,1,1,3,41,8,5,11,16,1,1,3,3,22,14,2,1,7,29,25,4,8,7,2,5,1
+649|Right now it is eleven minutes to eleven and the sentence you are reading has|6,1,2,4,39,6,4,9,18,1,1,3,2,27,15,1,1,10,32,23,5,6,7,6,6,1
+594|It is now six minutes to ten and this line is built from|3,2,1,3,34,9,2,8,19,1,1,3,3,26,15,1,1,10,29,25,6,4,7,4,5,1
+38|The time is twenty-two minutes to one and this sentence is made of|4,1,2,4,37,8,3,8,16,1,1,1,4,27,19,1,1,9,31,24,7,5,6,4,6,1
+410|It is now ten minutes to seven and this sentence has|4,1,2,3,37,7,3,9,14,1,1,1,2,25,16,1,1,8,30,24,5,8,7,2,5,1
+597|The time is three minutes to ten and this line is built from|3,2,1,3,37,8,2,9,19,1,1,3,4,25,14,1,1,10,29,26,6,5,6,4,5,1
+416|Right now it is four minutes to seven and this sentence has|4,1,2,3,38,8,4,11,15,1,1,2,2,23,16,1,1,10,31,26,5,7,7,3,5,1
+580|The time is twenty minutes to ten and the sentence you are reading holds|5,1,2,5,42,8,3,9,14,1,1,3,3,24,16,1,1,11,30,25,6,7,6,4,7,1
+200|It is twenty minutes past three and the sentence you are reading contains|7,1,3,4,38,6,4,8,17,1,1,1,2,25,14,2,1,10,35,26,6,7,6,6,7,1
+445|It is now twenty-five minutes past seven and this line has|5,1,1,3,33,7,2,9,16,1,1,2,2,23,15,2,1,8,32,27,4,6,10,4,6,1
+94|It is now twenty-six minutes to two and this line holds|3,1,1,4,34,7,3,9,19,1,1,3,2,26,16,1,1,8,29,24,5,5,8,5,6,1
+132|Right now it is twelve minutes past two and the sentence you are reading uses|6,1,2,4,35,7,4,7,18,1,1,2,2,23,15,2,1,9,36,25,6,7,10,6,6,1
+656|It is now four minutes to eleven and this line contains|4,1,2,3,38,7,5,9,18,1,1,3,2,27,16,1,1,7,29,24,5,8,8,2,5,1
+671|It is eleven minutes past eleven and the sentence you are reading is made of|7,1,2,5,44,11,2,5,15,1,1,4,3,25,16,2,1,9,31,22,5,10,7,3,6,1
+339|At this moment it is twenty-one minutes to six and this sentence uses|4,1,2,3,34,6,2,7,19,1,1,1,4,25,16,1,1,7,37,25,6,6,6,8,6,1
+515|It is twenty-five minutes to nine and this line is made of|4,1,1,4,34,8,2,6,19,1,1,2,3,26,17,1,1,7,31,21,5,7,6,5,6,1
+134|At this moment it is fourteen minutes past two and the sentence you are reading is made of|8,1,2,5,40,9,4,7,19,1,1,1,5,28,17,2,1,9,33,25,6,7,6,4,6,1
+43|At this moment it is seventeen minutes to one and this line is built from|4,2,1,3,37,8,2,9,20,1,1,3,5,26,15,1,1,9,33,27,5,7,6,4,6,1
+435|It is now a quarter past seven and the sentence you are reading contains|9,1,3,4,36,7,3,7,16,1,1,2,1,24,15,2,2,12,35,24,6,7,8,6,6,1
+526|Right now it is fourteen minutes to nine and this sentence holds|3,1,2,4,38,6,4,10,16,1,1,2,2,27,17,1,1,9,32,27,5,7,8,3,5,1
+57|At this moment it is three minutes to one and this sentence uses|4,1,2,3,35,8,3,10,18,1,1,1,4,22,16,1,1,9,30,26,6,5,5,4,5,1
+301|Right now it is one minute past five and this sentence holds|4,1,2,4,31,8,6,10,18,1,1,2,2,24,18,2,1,8,29,25,6,4,9,3,5,1
+81|The time is twenty-one minutes past one and the sentence you are reading is built from|6,2,2,4,42,7,5,8,17,1,1,2,4,27,17,2,1,9,35,28,6,8,9,3,7,1
+540|It is nine o'clock and the sentence you are reading holds|5,1,4,5,37,10,4,8,16,1,2,3,1,24,15,1,1,9,28,20,5,7,5,3,6,1
+695|Right now it is twenty-five minutes to twelve and the sentence you are reading is made of|6,1,2,5,46,9,4,7,17,1,1,3,3,27,16,1,1,10,32,25,5,11,8,4,7,1
+586|It is fourteen minutes to ten and this line contains|4,1,2,3,33,7,2,7,16,1,1,2,2,25,18,1,1,9,31,24,6,6,7,4,5,1
+114|Right now it is six minutes to two and the sentence you are reading is built from|5,2,2,4,38,7,5,9,20,1,1,3,3,25,16,1,1,11,32,27,6,8,9,4,7,1
+314|It is now fourteen minutes past five and this line has|5,1,1,3,35,9,4,10,19,1,1,2,2,23,14,2,1,8,28,26,5,6,8,3,5,1
+637|Right now it is twenty-three minutes to eleven and the sentence you are reading holds|5,1,2,5,44,8,5,9,16,1,1,4,2,28,17,1,1,11,30,24,6,9,7,3,7,1
+693|At this moment it is twenty-seven minutes to twelve and this sentence uses|4,1,2,3,40,7,3,8,14,1,1,2,4,25,16,1,1,9,36,27,7,8,7,4,6,1
+107|It is thirteen minutes to two and the sentence you are reading has|6,1,2,4,35,7,2,7,15,1,1,1,2,24,17,1,1,10,33,24,6,6,7,6,6,1
+663|It is three minutes past eleven and the sentence you are reading is made of|7,1,2,5,45,7,3,10,16,1,1,3,3,21,13,2,1,12,33,26,4,8,6,5,6,1
+665|The time is five minutes past eleven and this line holds|4,1,1,4,35,8,2,9,17,1,1,4,3,23,16,2,1,9,31,22,6,7,6,4,5,1
+280|The time is twenty minutes to five and the sentence you are reading is built from|5,2,2,4,45,9,3,7,14,1,1,3,4,26,17,1,1,11,32,27,7,10,8,2,7,1
+58|It is now two minutes to one and this line has|4,1,1,3,35,7,2,8,15,1,1,2,2,26,17,1,1,7,29,23,4,6,9,3,5,1
+96|Right now it is twenty-four minutes to two and the sentence you are reading is made of|6,1,2,5,40,8,5,7,16,1,1,1,3,28,19,1,1,10,31,24,6,7,7,4,7,1
+621|The time is twenty-one minutes past ten and this line is built from|4,2,1,3,38,9,3,10,17,1,1,4,4,24,15,2,1,11,31,28,7,5,6,3,6,1
+264|It is twenty-four minutes past four and this line is made of|5,1,1,4,32,8,2,7,17,1,1,2,3,23,17,2,1,9,32,25,6,6,9,4,6,1
+133|At this moment it is thirteen minutes past two and this line has|6,1,1,3,35,7,3,12,18,1,1,3,4,20,14,2,1,10,31,28,5,6,6,4,5,1
+218|It is twenty-two minutes to four and this line has|4,1,1,3,32,7,3,8,16,1,1,2,2,24,17,1,1,8,29,25,6,5,9,4,6,1
+62|It is now two minutes past one and the sentence you are reading uses|6,1,2,4,32,5,2,6,14,1,1,1,2,24,19,2,1,10,33,26,7,3,10,6,6,1
+295|It is five minutes to five and the sentence you are reading is built from|5,2,2,4,41,9,2,6,17,1,1,3,3,25,17,1,1,11,32,23,6,9,7,4,6,1
+69|It is now nine minutes past one and the sentence you are reading uses|6,1,2,4,34,6,5,7,18,1,1,1,2,24,17,2,1,8,35,22,7,6,8,6,6,1
+516|It is twenty-four minutes to nine and the sentence you are reading is built from|5,2,2,4,44,8,5,8,16,1,1,3,3,27,17,1,1,11,32,27,7,9,8,2,7,1
+364|It is now four minutes past six and the sentence you are reading uses|6,1,2,4,33,6,4,7,16,1,1,1,2,22,17,2,1,10,36,24,8,5,8,7,6,1
+666|It is now six minutes past eleven and the sentence you are reading uses|6,1,2,4,35,8,4,7,19,1,1,2,2,24,15,2,1,9,35,23,7,6,8,6,6,1
+386|Right now it is twenty-six minutes past six and this sentence holds|4,1,2,4,32,7,4,9,18,1,1,2,2,23,16,2,1,8,35,27,5,7,10,5,6,1
+14|It is fourteen minutes past twelve and the sentence you are reading is made of|7,1,2,5,42,8,5,8,17,1,1,2,3,24,16,2,1,9,32,27,5,8,9,3,6,1
+406|At this moment it is fourteen minutes to seven and this line uses|4,1,1,3,36,8,3,9,17,1,1,2,4,24,17,1,1,10,32,26,8,6,5,4,5,1
+311|Right now it is eleven minutes past five and this sentence is made of|5,1,2,4,41,11,3,9,16,1,1,3,3,23,15,2,1,10,30,25,4,8,7,2,5,1
+505|At this moment it is twenty-five minutes past eight and the sentence you are reading is made of|8,1,2,5,41,7,6,9,20,1,1,1,5,29,16,2,1,7,32,29,4,7,8,3,8,1
+119|It is one minute to two and this sentence contains|4,1,3,3,35,8,4,8,17,1,1,1,2,25,17,1,1,8,29,24,6,6,6,4,5,1
+712|The time is eight minutes to twelve and the sentence you are reading is built from|5,2,2,4,43,9,5,9,17,1,1,4,4,24,17,1,1,12,31,26,8,8,7,3,6,1
+163|The time is seventeen minutes to three and the sentence you are reading is made of|6,1,2,5,42,8,4,8,19,1,1,1,4,26,17,1,1,9,31,23,5,6,5,6,6,1
+66|It is six minutes past one and the sentence you are reading has|7,1,2,4,36,6,3,7,16,1,1,1,2,24,15,2,1,8,37,21,5,7,6,7,6,1
+696|It is twenty-four minutes to twelve and this sentence contains|4,1,3,3,37,7,3,9,17,1,1,2,2,26,15,1,1,9,32,28,5,6,8,4,6,1
+592|It is eight minutes to ten and the sentence you are reading uses|5,1,2,4,35,6,3,6,17,1,1,1,2,24,16,1,1,9,34,22,7,6,6,7,6,1
+106|Right now it is fourteen minutes to two and the sentence you are reading uses|5,1,2,4,35,8,4,6,16,1,1,2,2,27,20,1,1,11,31,24,9,6,9,4,7,1
+554|At this moment it is fourteen minutes past nine and this line contains|6,1,2,3,30,9,1,6,20,1,1,2,4,26,15,2,1,7,34,25,5,7,7,5,6,1
+104|The time is sixteen minutes to two and this line has|4,1,1,3,35,7,2,9,16,1,1,2,3,22,16,1,1,8,30,24,5,7,7,4,5,1
+39|It is now twenty-one minutes to one and this line is made of|4,1,1,4,35,8,5,9,19,1,1,2,3,26,18,1,1,8,28,23,6,4,7,4,6,1
+11|It is now eleven minutes past twelve and the sentence you are reading holds|6,1,2,5,37,7,4,7,18,1,1,4,2,25,16,2,1,8,34,22,6,9,9,5,6,1
+33|It is now twenty-seven minutes to one and this sentence has|4,1,2,3,36,6,2,9,17,1,1,1,2,25,15,1,1,7,33,25,3,6,8,6,6,1
+679|It is now nineteen minutes past eleven and this line is made of|5,1,1,4,43,11,4,8,17,1,1,4,3,26,15,2,1,8,29,23,5,8,7,2,5,1
+221|It is nineteen minutes to four and the sentence you are reading has|6,1,2,4,34,8,4,7,18,1,1,1,2,25,16,1,1,9,30,20,7,6,5,5,6,1
+36|It is twenty-four minutes to one and the sentence you are reading uses|5,1,2,4,41,6,3,6,11,1,1,2,2,27,19,1,1,10,32,24,7,7,8,3,7,1
+223|It is seventeen minutes to four and this line contains|4,1,2,3,34,7,1,6,14,1,1,2,2,27,19,1,1,10,31,23,7,6,6,4,5,1
+86|Right now it is twenty-six minutes past one and this line uses|4,1,1,3,36,8,3,9,17,1,1,3,2,24,15,2,1,11,34,24,7,6,7,5,6,1
+198|It is eighteen minutes past three and this line has|5,1,1,3,38,5,5,12,18,1,1,3,2,20,10,2,1,6,29,26,2,7,8,3,5,1
+345|It is now a quarter to six and this sentence uses|5,1,2,3,30,7,2,6,15,1,1,1,1,20,16,1,2,7,31,22,4,6,8,5,5,1
+476|Right now it is four minutes to eight and this sentence uses|3,1,2,3,36,6,5,10,17,1,1,1,2,22,16,1,1,8,32,27,5,7,8,4,5,1
+15|The time is a quarter past twelve and the sentence you are reading has|9,1,2,4,35,7,2,9,14,1,1,2,2,23,15,2,2,13,30,29,6,4,10,3,6,1
+322|At this moment it is twenty-two minutes past five and the sentence you are reading holds|7,1,2,5,35,7,4,9,20,1,1,2,4,28,16,2,1,9,33,29,6,6,9,4,8,1
+42|It is eighteen minutes to one and the sentence you are reading is made of|6,1,2,5,38,6,4,7,19,1,1,1,3,29,17,1,1,9,31,20,6,4,4,6,6,1
+116|It is now four minutes to two and the sentence you are reading uses|5,1,2,4,38,6,4,7,16,1,1,1,2,26,18,1,1,9,33,21,7,7,7,5,6,1
+196|The time is sixteen minutes past three and this sentence is made of|5,1,2,4,39,11,1,7,15,1,1,2,4,24,16,2,1,10,33,24,7,7,6,4,5,1
+641|At this moment it is nineteen minutes to eleven and this line uses|4,1,1,3,42,7,2,8,16,1,1,3,4,29,17,1,1,9,31,24,6,7,5,3,5,1
+281|The time is nineteen minutes to five and the sentence you are reading uses|5,1,2,4,44,9,4,8,16,1,1,2,3,26,17,1,1,11,31,23,8,7,5,4,6,1
+689|It is twenty-nine minutes past eleven and this sentence uses|4,1,2,3,35,7,2,6,17,1,1,2,2,24,14,2,1,7,36,25,6,8,9,5,6,1
+227|Right now it is thirteen minutes to four and this sentence holds|3,1,2,4,37,6,2,10,16,1,1,3,2,23,16,1,1,11,34,26,5,7,7,6,5,1
+417|The time is three minutes to seven and the sentence you are reading has|6,1,2,4,41,6,2,9,13,1,1,2,3,24,17,1,1,12,33,24,6,7,7,5,6,1
+313|At this moment it is thirteen minutes past five and the sentence you are reading is made of|8,1,2,5,42,7,5,9,20,1,1,1,5,29,16,2,1,7,31,29,3,8,8,2,7,1
+646|Right now it is fourteen minutes to eleven and the sentence you are reading is built from|5,2,2,4,45,9,5,8,17,1,1,4,3,26,17,1,1,12,32,27,7,10,8,3,6,1
+523|It is now seventeen minutes to nine and the sentence you are reading has|6,1,2,4,39,5,3,8,17,1,1,1,2,30,17,1,1,9,31,22,5,7,6,4,6,1
+391|The time is twenty-nine minutes to seven and this sentence is made of|4,1,2,4,39,7,2,7,17,1,1,1,4,29,16,1,1,8,34,23,6,7,6,5,6,1
+187|It is now seven minutes past three and this line is built from|4,2,1,3,36,8,2,9,17,1,1,3,3,24,15,2,1,10,32,27,5,7,9,2,5,1
+569|At this moment it is twenty-nine minutes past nine and the sentence you are reading holds|7,1,2,5,46,7,5,11,18,1,1,3,4,29,14,2,1,10,33,28,5,8,6,3,7,1
+612|It is twelve minutes past ten and this line has|5,1,1,3,34,7,1,7,14,1,1,3,2,24,16,2,1,9,31,21,6,7,6,4,5,1
+537|It is now three minutes to nine and this sentence holds|3,1,2,4,34,7,2,9,16,1,1,2,2,25,17,1,1,9,30,24,5,6,8,3,5,1
+497|It is seventeen minutes past eight and the sentence you are reading has|7,1,2,4,36,6,4,8,19,1,1,1,2,25,14,2,1,9,35,23,6,6,6,7,6,1
+246|It is now six minutes past four and the sentence you are reading uses|6,1,2,4,33,6,4,7,16,1,1,1,2,22,17,2,1,10,36,24,8,5,8,7,6,1
+667|It is seven minutes past eleven and the sentence you are reading has|7,1,2,4,35,8,5,9,18,1,1,2,2,23,15,2,1,9,32,24,6,6,8,4,6,1
+506|It is twenty-six minutes past eight and this sentence contains|5,1,3,3,39,3,2,11,17,1,1,3,2,25,12,2,1,9,32,30,2,7,9,3,6,1
+544|Right now it is four minutes past nine and the sentence you are reading has|7,1,2,4,38,7,6,10,18,1,1,1,2,27,15,2,1,9,32,25,5,7,8,3,6,1
+108|Right now it is twelve minutes to two and this line is made of|4,1,1,4,37,8,4,9,18,1,1,3,3,25,16,1,1,10,29,23,6,6,7,4,5,1
+412|The time is eight minutes to seven and this line is made of|4,1,1,4,37,8,3,9,17,1,1,2,4,24,16,1,1,9,30,22,6,7,5,3,5,1
+496|At this moment it is sixteen minutes past eight and the sentence you are reading is made of|8,1,2,5,39,8,6,9,24,1,1,1,5,26,14,2,1,7,35,27,5,8,6,6,7,1
+705|It is a quarter to twelve and this line holds|5,1,1,4,32,7,4,8,14,1,1,4,1,21,18,1,2,9,27,22,6,6,8,3,5,1
+19|It is now nineteen minutes past twelve and the sentence you are reading uses|6,1,2,4,43,9,4,8,16,1,1,3,2,25,15,2,1,11,33,25,7,7,8,4,6,1
+366|At this moment it is six minutes past six and this sentence is made of|6,1,2,4,32,7,3,9,21,1,1,1,5,22,15,2,1,6,36,28,3,5,8,7,6,1
+622|It is now twenty-two minutes past ten and the sentence you are reading uses|6,1,2,4,38,7,4,6,17,1,1,1,2,27,15,2,1,7,36,25,6,8,9,5,7,1
+59|It is now one minute to one and this sentence has|4,1,2,3,33,6,2,7,16,1,1,1,2,26,18,1,1,6,29,22,4,5,9,5,5,1
+226|It is now fourteen minutes to four and this sentence is built from|3,2,2,3,43,9,2,9,15,1,1,3,3,26,17,1,1,11,31,27,5,7,8,2,5,1
+353|It is seven minutes to six and this line is made of|4,1,1,4,34,8,2,7,16,1,1,2,3,23,17,1,1,9,31,20,6,7,5,4,5,1
+176|It is now four minutes to three and the sentence you are reading holds|5,1,2,5,38,7,4,9,16,1,1,2,2,25,18,1,1,10,31,23,6,7,7,4,6,1
+224|It is sixteen minutes to four and the sentence you are reading contains|6,1,3,4,41,7,3,7,14,1,1,2,2,25,18,1,1,12,34,23,7,7,6,6,6,1
+562|At this moment it is twenty-two minutes past nine and this line holds|5,1,1,4,33,6,3,11,18,1,1,4,4,22,16,2,1,10,33,28,6,4,7,6,6,1
+409|It is now eleven minutes to seven and the sentence you are reading is made of|6,1,2,5,45,7,3,7,17,1,1,2,3,28,16,1,1,9,33,21,4,9,6,5,6,1
+615|At this moment it is a quarter past ten and this sentence is made of|8,1,2,4,33,7,3,10,14,1,1,2,4,21,19,2,2,12,31,31,6,4,8,2,5,1
+503|It is twenty-three minutes past eight and the sentence you are reading is built from|6,2,2,4,41,9,5,10,18,1,1,3,3,24,15,2,1,12,31,29,6,5,8,3,7,1
+479|It is now one minute to eight and the sentence you are reading uses|5,1,2,4,38,6,5,7,19,1,1,1,2,26,17,1,1,6,31,22,5,8,7,5,6,1
+26|It is now twenty-six minutes past twelve and the sentence you are reading uses|6,1,2,4,36,5,5,8,19,1,1,2,2,23,14,2,1,8,36,28,6,6,10,7,7,1
+367|It is seven minutes past six and this sentence uses|4,1,2,3,36,7,1,6,16,1,1,1,2,23,14,2,1,7,35,22,5,9,7,5,5,1
+141|Right now it is twenty-one minutes past two and this sentence uses|4,1,2,3,34,6,3,9,17,1,1,1,2,25,16,2,1,10,33,28,6,4,9,5,6,1
+244|Right now it is four minutes past four and the sentence you are reading uses|6,1,2,4,37,7,6,9,18,1,1,2,2,23,16,2,1,11,35,24,8,7,8,5,6,1
+470|It is ten minutes to eight and the sentence you are reading uses|5,1,2,4,35,6,3,6,17,1,1,1,2,24,16,1,1,9,34,22,7,6,6,7,6,1
+188|Right now it is eight minutes past three and the sentence you are reading is built from|6,2,2,4,36,8,5,13,22,1,1,2,3,21,16,2,1,15,33,33,6,4,9,5,7,1
+34|At this moment it is twenty-six minutes to one and this sentence is built from|4,2,2,3,34,7,2,7,20,1,1,2,5,26,16,1,1,7,36,29,5,8,9,5,7,1
+167|Right now it is thirteen minutes to three and this sentence has|4,1,2,3,39,7,5,11,18,1,1,2,2,28,15,1,1,8,29,27,4,6,9,2,5,1
+253|It is thirteen minutes past four and this line contains|5,1,2,3,32,8,3,8,19,1,1,2,2,26,15,2,1,7,29,29,4,5,10,2,5,1
+211|It is now twenty-nine minutes to four and this sentence uses|3,1,2,3,34,6,2,7,16,1,1,1,2,26,17,1,1,9,34,24,7,5,8,6,6,1
+30|It is now half past twelve and the sentence you are reading uses|7,1,2,4,35,7,3,8,14,1,1,3,1,22,16,2,1,10,32,24,6,6,9,5,6,1
+517|Right now it is twenty-three minutes to nine and this line has|4,1,1,3,35,8,4,10,19,1,1,2,2,29,15,1,1,9,27,26,5,4,8,3,6,1
+438|It is now eighteen minutes past seven and this sentence is built from|4,2,2,3,36,7,3,9,19,1,1,2,3,24,14,2,1,10,36,27,6,6,8,5,5,1
+442|It is twenty-two minutes past seven and this sentence uses|4,1,2,3,33,8,2,7,15,1,1,1,2,24,16,2,1,9,34,26,7,5,9,4,6,1
+383|It is now twenty-three minutes past six and this sentence uses|4,1,2,3,34,7,2,9,16,1,1,1,2,24,15,2,1,10,33,28,6,3,9,5,6,1
+714|The time is six minutes to twelve and this sentence is made of|4,1,2,4,38,8,3,9,17,1,1,2,4,23,16,1,1,9,32,25,6,7,7,4,5,1
+317|It is now seventeen minutes past five and the sentence you are reading uses|6,1,2,4,39,8,5,8,19,1,1,1,2,28,15,2,1,9,33,24,7,6,7,4,6,1
+686|It is now twenty-six minutes past eleven and this sentence has|5,1,2,3,37,7,3,9,17,1,1,2,2,25,14,2,1,8,34,26,5,8,9,4,6,1
+616|The time is sixteen minutes past ten and this line is built from|4,2,1,3,37,8,2,9,19,1,1,4,4,23,14,2,1,11,33,26,7,6,6,5,5,1
+45|It is now a quarter to one and this line contains|6,1,2,3,34,8,3,9,19,1,1,2,1,25,15,1,2,9,26,25,3,5,8,3,5,1
+53|It is seven minutes to one and the sentence you are reading has|6,1,2,4,36,5,3,8,17,1,1,1,2,24,16,1,1,9,33,22,5,6,6,7,6,1
+698|The time is twenty-two minutes to twelve and this sentence is made of|4,1,2,4,38,7,3,9,17,1,1,2,4,24,16,1,1,9,33,27,6,6,8,5,6,1
+22|At this moment it is twenty-two minutes past twelve and this line has|6,1,1,3,37,6,2,10,17,1,1,3,4,25,14,2,1,9,33,29,5,7,8,4,6,1
+527|It is now thirteen minutes to nine and the sentence you are reading is built from|5,2,2,4,39,6,4,9,21,1,1,3,3,28,16,1,1,11,32,27,6,6,8,5,7,1
+172|Right now it is eight minutes to three and the sentence you are reading holds|5,1,2,5,37,6,4,9,19,1,1,2,2,26,16,1,1,10,33,24,5,7,7,6,6,1
+567|The time is twenty-seven minutes past nine and the sentence you are reading uses|6,1,2,4,43,4,3,9,16,1,1,2,3,26,13,2,1,11,38,26,6,6,7,7,7,1
+522|Right now it is eighteen minutes to nine and this sentence has|4,1,2,3,37,8,4,10,17,1,1,1,2,27,15,1,1,9,30,24,5,6,6,3,5,1
+315|Right now it is a quarter past five and this sentence contains|7,1,3,3,38,5,4,10,17,1,1,1,1,29,13,2,2,10,29,29,3,6,8,2,5,1
+205|At this moment it is twenty-five minutes past three and the sentence you are reading uses|7,1,2,4,41,9,4,7,15,1,1,1,4,28,17,2,1,10,36,26,8,7,6,4,7,1
+718|It is two minutes to twelve and the sentence you are reading uses|5,1,2,4,37,6,4,7,17,1,1,2,2,22,16,1,1,8,33,25,6,8,9,5,6,1
+263|It is twenty-three minutes past four and the sentence you are reading holds|6,1,2,5,36,8,4,9,17,1,1,2,2,23,15,2,1,10,34,27,6,6,8,5,7,1
+68|It is eight minutes past one and the sentence you are reading has|7,1,2,4,34,5,3,7,16,1,1,1,2,24,16,2,1,9,36,22,6,6,7,7,6,1
+703|It is now seventeen minutes to twelve and the sentence you are reading contains|6,1,3,4,44,7,3,7,16,1,1,2,2,28,16,1,1,10,33,25,5,9,7,5,6,1
+483|It is three minutes past eight and the sentence you are reading uses|6,1,2,4,34,7,5,8,17,1,1,1,2,21,16,2,1,10,34,24,8,5,6,6,6,1
+662|It is two minutes past eleven and the sentence you are reading uses|6,1,2,4,35,7,4,6,17,1,1,2,2,22,16,2,1,8,35,24,7,8,9,5,6,1
+365|At this moment it is five minutes past six and the sentence you are reading contains|8,1,3,4,35,9,4,8,22,1,1,1,4,27,15,2,1,9,35,26,6,7,6,6,7,1
+252|At this moment it is twelve minutes past four and the sentence you are reading is made of|8,1,2,5,36,8,6,9,20,1,1,2,5,24,16,2,1,9,34,28,7,7,8,4,7,1
+579|It is now twenty-one minutes to ten and this sentence has|4,1,2,3,32,6,3,9,16,1,1,1,2,24,17,1,1,8,30,26,5,4,8,5,6,1
+29|Right now it is twenty-nine minutes past twelve and this sentence holds|4,1,2,4,35,8,3,9,17,1,1,3,2,27,15,2,1,10,34,27,6,6,9,4,6,1
+89|It is now twenty-nine minutes past one and this sentence contains|5,1,3,3,39,4,2,10,17,1,1,1,2,31,16,2,1,9,31,28,3,5,7,3,6,1
+635|It is now twenty-five minutes to eleven and this line uses|3,1,1,3,41,6,2,8,14,1,1,3,2,26,17,1,1,9,31,23,5,7,7,4,6,1
+501|At this moment it is twenty-one minutes past eight and the sentence you are reading uses|7,1,2,4,42,6,5,7,17,1,1,1,4,28,16,2,1,7,38,26,6,9,7,5,7,1
+564|At this moment it is twenty-four minutes past nine and this sentence holds|5,1,2,4,34,8,3,9,19,1,1,2,4,28,16,2,1,9,35,27,7,6,7,4,6,1
+716|Right now it is four minutes to twelve and the sentence you are reading uses|5,1,2,4,36,7,6,8,17,1,1,2,2,24,18,1,1,10,32,25,8,7,9,4,6,1
+469|It is eleven minutes to eight and the sentence you are reading uses|5,1,2,4,36,7,5,8,19,1,1,2,2,22,15,1,1,8,33,24,6,6,7,6,6,1
+530|Right now it is ten minutes to nine and the sentence you are reading is built from|5,2,2,4,38,8,6,10,20,1,1,3,3,25,15,1,1,11,31,28,6,6,7,4,7,1
+6|At this moment it is six minutes past twelve and this sentence holds|5,1,2,4,35,10,1,7,17,1,1,3,4,25,16,2,1,9,34,24,7,9,6,4,5,1
+262|The time is twenty-two minutes past four and the sentence you are reading is made of|7,1,2,5,41,10,4,7,15,1,1,1,4,26,18,2,1,9,32,25,6,7,8,3,7,1
+189|Right now it is nine minutes past three and this sentence holds|4,1,2,4,33,7,2,9,17,1,1,2,2,25,16,2,1,10,33,26,5,6,9,4,5,1
+454|It is twenty-six minutes to eight and the sentence you are reading is made of|6,1,2,5,42,8,5,7,17,1,1,1,3,26,17,1,1,8,32,24,5,9,7,4,7,1
+65|The time is five minutes past one and this sentence is made of|5,1,2,4,37,9,2,8,17,1,1,1,4,24,16,2,1,9,33,23,6,7,6,4,5,1
+614|The time is fourteen minutes past ten and this sentence is made of|5,1,2,4,34,10,3,8,19,1,1,1,4,22,16,2,1,8,31,26,6,5,6,5,5,1
+673|It is now thirteen minutes past eleven and the sentence you are reading contains|7,1,3,4,38,7,4,8,19,1,1,2,2,29,15,2,1,10,34,26,6,6,7,5,6,1
+31|It is twenty-nine minutes to one and the sentence you are reading has|6,1,2,4,38,7,5,9,18,1,1,1,2,27,15,1,1,8,30,23,5,6,6,4,7,1
+710|It is ten minutes to twelve and the sentence you are reading has|6,1,2,4,39,6,3,8,14,1,1,3,2,24,16,1,1,11,32,24,7,7,7,5,6,1
+690|It is now half past eleven and the sentence you are reading has|8,1,2,4,38,8,5,10,16,1,1,3,1,25,14,2,1,9,29,23,5,6,7,4,6,1
+316|The time is sixteen minutes past five and this line uses|4,1,1,3,39,7,2,10,18,1,1,2,3,24,13,2,1,9,31,25,5,7,6,3,5,1
+74|At this moment it is fourteen minutes past one and the sentence you are reading uses|7,1,2,4,35,8,5,8,20,1,1,1,4,24,16,2,1,9,35,26,8,6,6,6,7,1
+222|At this moment it is eighteen minutes to four and this line contains|5,1,2,3,35,8,5,11,21,1,1,3,4,22,16,1,1,8,30,28,5,7,6,4,6,1
+272|The time is twenty-eight minutes to five and this line has|4,1,1,3,37,7,2,10,16,1,1,2,3,23,14,1,1,9,30,25,5,7,6,4,6,1
+375|The time is a quarter past six and this sentence contains|7,1,3,3,40,5,2,11,13,1,1,3,2,21,14,2,2,12,31,29,3,6,8,3,5,1
+180|It is three o'clock and the sentence you are reading holds|5,1,4,5,34,8,4,8,17,1,2,3,1,22,16,1,1,9,29,20,5,6,6,5,6,1
+60|It is one o'clock and the sentence you are reading contains|6,1,5,4,38,7,4,7,16,1,2,2,1,27,17,1,1,9,30,19,5,8,4,3,5,1
+475|At this moment it is five minutes to eight and this line is built from|4,2,1,3,31,8,4,10,21,1,1,3,5,22,17,1,1,9,30,28,6,5,6,4,6,1
+439|It is now nineteen minutes past seven and the sentence you are reading is built from|6,2,2,4,45,8,3,7,17,1,1,3,3,26,14,2,1,11,37,25,6,10,7,5,6,1
+653|Right now it is seven minutes to eleven and this sentence uses|3,1,2,3,41,7,3,9,15,1,1,2,2,26,16,1,1,9,32,25,4,7,8,3,5,1
+161|The time is nineteen minutes to three and this line uses|3,1,1,3,45,10,1,10,15,1,1,3,3,24,13,1,1,11,26,25,5,6,4,3,5,1
+148|It is twenty-eight minutes past two and this sentence has|5,1,2,3,31,6,3,10,16,1,1,1,2,23,15,2,1,8,30,29,4,2,9,4,6,1
+184|Right now it is four minutes past three and the sentence you are reading uses|6,1,2,4,36,8,5,8,17,1,1,2,2,24,17,2,1,12,34,25,9,7,9,4,6,1
+546|Right now it is six minutes past nine and the sentence you are reading is built from|6,2,2,4,38,7,5,9,22,1,1,3,3,26,14,2,1,11,35,27,6,8,9,5,7,1
+88|It is now twenty-eight minutes past one and the sentence you are reading uses|6,1,2,4,34,6,6,8,19,1,1,1,2,26,17,2,1,9,34,25,8,4,8,6,7,1
+371|It is now eleven minutes past six and the sentence you are reading uses|6,1,2,4,36,6,4,7,17,1,1,2,2,24,15,2,1,9,38,23,7,6,8,7,6,1
+183|The time is three minutes past three and the sentence you are reading contains|7,1,3,4,44,9,3,11,16,1,1,2,3,23,15,2,1,14,32,28,6,5,6,5,6,1
+193|The time is thirteen minutes past three and the sentence you are reading is made of|7,1,2,5,45,10,3,9,16,1,1,2,4,24,15,2,1,11,32,27,5,8,7,3,6,1
+429|It is now nine minutes past seven and the sentence you are reading has|7,1,2,4,36,6,4,7,17,1,1,1,2,26,15,2,1,7,37,22,5,8,8,6,6,1
+691|At this moment it is twenty-nine minutes to twelve and the sentence you are reading holds|6,1,2,5,43,7,4,9,17,1,1,3,4,28,16,1,1,10,34,27,6,8,6,5,7,1
+463|It is now seventeen minutes to eight and this line holds|3,1,1,4,39,8,4,10,17,1,1,3,2,27,15,1,1,8,29,24,5,6,6,3,5,1
+539|The time is one minute to nine and this line is made of|4,1,1,4,39,8,3,8,19,1,1,2,4,29,16,1,1,7,27,21,5,6,5,3,5,1
+474|At this moment it is six minutes to eight and the sentence you are reading holds|6,1,2,5,35,8,4,10,20,1,1,2,4,23,15,1,1,9,33,27,5,6,6,6,7,1
+185|At this moment it is five minutes past three and the sentence you are reading has|8,1,2,4,37,9,4,10,18,1,1,2,4,23,15,2,1,11,34,26,7,6,6,5,6,1
+319|It is nineteen minutes past five and the sentence you are reading has|7,1,2,4,37,8,4,8,19,1,1,1,2,29,15,2,1,9,31,23,6,5,6,4,6,1
+333|It is now twenty-seven minutes to six and the sentence you are reading contains|6,1,3,4,39,6,3,8,19,1,1,1,2,30,16,1,1,10,31,24,5,7,5,5,7,1
+213|Right now it is twenty-seven minutes to four and the sentence you are reading has|6,1,2,4,34,6,6,9,18,1,1,1,2,26,18,1,1,10,32,24,7,5,8,6,7,1
+318|Right now it is eighteen minutes past five and this line contains|5,1,2,3,35,7,4,8,19,1,1,2,2,27,16,2,1,7,32,27,4,9,10,2,5,1
+545|Right now it is five minutes past nine and this line contains|5,1,2,3,30,7,3,9,21,1,1,2,2,26,15,2,1,8,31,26,3,5,9,4,6,1
+415|At this moment it is five minutes to seven and this sentence holds|4,1,2,4,37,9,3,10,19,1,1,2,4,25,16,1,1,8,31,26,5,8,5,3,5,1
+507|It is twenty-seven minutes past eight and the sentence you are reading contains|7,1,3,4,43,9,4,8,15,1,1,2,2,29,15,2,1,11,34,26,6,7,7,3,7,1
+583|The time is seventeen minutes to ten and the sentence you are reading is built from|5,2,2,4,41,9,3,6,17,1,1,2,4,26,17,1,1,10,34,25,7,8,6,5,6,1
+178|It is now two minutes to three and this line is made of|4,1,1,4,38,8,4,10,17,1,1,2,3,23,16,1,1,9,28,25,5,6,7,3,5,1
+443|It is twenty-three minutes past seven and this line is made of|5,1,1,4,38,7,2,9,16,1,1,2,3,23,14,2,1,10,33,26,5,7,7,4,6,1
+591|It is now nine minutes to ten and this sentence contains|4,1,3,3,36,6,2,7,16,1,1,1,2,29,17,1,1,8,32,24,5,7,7,4,5,1
+331|Right now it is twenty-nine minutes to six and the sentence you are reading has|6,1,2,4,32,5,6,9,21,1,1,1,2,28,17,1,1,8,30,26,5,4,9,6,8,1
+110|It is ten minutes to two and this sentence has|4,1,2,3,35,8,4,8,14,1,1,1,2,24,17,1,1,7,29,25,6,7,8,2,5,1
+186|At this moment it is six minutes past three and this sentence holds|5,1,2,4,34,8,3,10,17,1,1,2,4,22,16,2,1,9,35,28,6,7,7,4,5,1
+212|Right now it is twenty-eight minutes to four and the sentence you are reading uses|5,1,2,4,43,7,6,9,15,1,1,1,2,28,17,1,1,10,32,27,6,7,8,3,7,1
+342|It is eighteen minutes to six and the sentence you are reading uses|5,1,2,4,39,7,4,7,19,1,1,1,2,27,15,1,1,8,33,21,6,6,5,6,6,1
+535|At this moment it is five minutes to nine and this sentence holds|4,1,2,4,37,8,3,9,19,1,1,2,4,29,17,1,1,7,31,25,5,8,6,2,5,1
+630|It is now half past ten and this sentence is made of|6,1,2,4,33,11,2,8,15,1,1,3,2,24,16,2,1,9,29,24,5,4,9,3,5,1
+228|It is twelve minutes to four and the sentence you are reading uses|5,1,2,4,35,7,6,8,17,1,1,2,2,22,18,1,1,9,31,24,8,6,8,4,6,1
+137|It is seventeen minutes past two and the sentence you are reading holds|6,1,2,5,37,8,5,9,19,1,1,2,2,24,15,2,1,8,33,26,5,7,8,4,6,1
+428|It is eight minutes past seven and this sentence has|5,1,2,3,34,8,4,10,16,1,1,1,2,20,14,2,1,8,31,25,5,7,6,3,5,1
+520|It is twenty minutes to nine and this sentence is built from|3,2,2,3,32,6,2,9,18,1,1,2,3,25,15,1,1,9,29,30,4,2,10,3,6,1
+557|It is now seventeen minutes past nine and this line contains|5,1,2,3,32,6,3,8,19,1,1,2,2,25,16,2,1,7,32,28,4,6,10,4,5,1
+678|Right now it is eighteen minutes past eleven and the sentence you are reading uses|6,1,2,4,40,7,7,8,17,1,1,2,2,25,16,2,1,9,35,24,7,8,8,4,6,1
+70|Right now it is ten minutes past one and the sentence you are reading has|7,1,2,4,36,8,5,8,15,1,1,1,2,26,17,2,1,10,34,24,7,7,7,4,6,1
+44|At this moment it is sixteen minutes to one and this sentence is made of|5,1,2,4,34,9,3,8,21,1,1,1,5,24,18,1,1,7,32,25,5,6,6,6,6,1
+130|Right now it is ten minutes past two and the sentence you are reading holds|6,1,2,5,34,6,3,7,19,1,1,2,2,27,16,2,1,9,35,24,5,7,9,6,6,1
+323|The time is twenty-three minutes past five and the sentence you are reading is made of|7,1,2,5,46,10,2,7,14,1,1,1,4,27,15,2,1,10,33,26,5,9,7,3,7,1
+473|The time is seven minutes to eight and this sentence contains|4,1,3,3,36,9,2,9,17,1,1,1,3,26,15,1,1,10,30,24,6,5,4,4,5,1
+157|Right now it is twenty-three minutes to three and this line is made of|4,1,1,4,39,9,4,10,18,1,1,2,3,27,15,1,1,10,28,26,5,5,7,3,6,1
+629|It is twenty-nine minutes past ten and the sentence you are reading uses|6,1,2,4,38,5,3,6,17,1,1,1,2,29,14,2,1,9,36,24,7,6,7,6,7,1
+320|It is twenty minutes past five and the sentence you are reading has|7,1,2,4,38,8,4,7,16,1,1,1,2,27,15,2,1,7,32,25,5,9,9,2,7,1
+40|At this moment it is twenty minutes to one and this line holds|4,1,1,4,35,7,2,9,17,1,1,3,4,27,18,1,1,9,31,23,6,6,5,4,6,1
+330|The time is half past five and this sentence is built from|5,2,2,3,36,11,2,10,15,1,1,4,3,18,14,2,1,10,32,26,5,7,7,3,4,1
+124|It is four minutes past two and this line holds|4,1,1,4,30,9,2,7,15,1,1,3,2,24,17,2,1,8,29,23,6,5,9,2,5,1
+414|It is six minutes to seven and this line is made of|4,1,1,4,34,8,2,7,16,1,1,2,3,23,17,1,1,9,31,20,6,7,5,4,5,1
+565|It is now twenty-five minutes past nine and the sentence you are reading uses|6,1,2,4,36,7,5,8,20,1,1,1,2,25,14,2,1,8,33,26,6,7,9,5,8,1
+105|Right now it is a quarter to two and the sentence you are reading is made of|8,1,2,5,36,6,8,10,18,1,1,1,2,23,17,1,2,10,28,28,5,4,9,4,6,1
+576|It is now twenty-four minutes to ten and the sentence you are reading contains|6,1,3,4,36,6,5,8,18,1,1,1,2,29,18,1,1,10,31,24,7,4,6,6,7,1
+326|The time is twenty-six minutes past five and the sentence you are reading contains|7,1,3,4,47,7,3,9,16,1,1,2,3,28,13,2,1,11,35,27,5,10,6,4,7,1
+155|It is now twenty-five minutes to three and the sentence you are reading is built from|5,2,2,4,40,8,5,8,19,1,1,2,3,27,16,1,1,9,30,27,5,8,9,2,7,1
+598|Right now it is two minutes to ten and this line holds|3,1,1,4,38,7,3,10,16,1,1,3,2,27,15,1,1,9,29,25,4,6,7,3,5,1
+465|At this moment it is a quarter to eight and this sentence is made of|7,1,2,4,33,8,4,9,17,1,1,1,4,22,18,1,2,10,31,26,6,5,6,4,5,1
+566|It is now twenty-six minutes past nine and this sentence is made of|5,1,2,4,37,7,3,8,19,1,1,1,3,26,14,2,1,8,36,24,5,7,7,6,6,1
+628|The time is twenty-eight minutes past ten and the sentence you are reading holds|6,1,2,5,44,9,4,10,14,1,1,3,3,25,15,2,1,11,32,28,6,7,7,3,7,1
+487|The time is seven minutes past eight and this sentence is made of|5,1,2,4,38,10,4,9,17,1,1,1,4,23,15,2,1,7,32,26,5,8,7,2,5,1
+455|The time is twenty-five minutes to eight and this sentence is built from|3,2,2,3,43,7,2,12,16,1,1,3,4,21,16,1,1,13,33,31,5,7,7,4,6,1
+47|At this moment it is thirteen minutes to one and this sentence uses|4,1,2,3,38,7,3,10,18,1,1,1,4,25,16,1,1,9,32,27,6,6,5,4,5,1
+675|It is now a quarter past eleven and this line is built from|6,2,1,3,30,8,4,8,18,1,1,4,2,20,14,2,2,10,29,25,6,5,9,3,5,1
+511|It is twenty-nine minutes to nine and the sentence you are reading is made of|6,1,2,5,40,8,4,6,19,1,1,1,3,31,17,1,1,8,29,21,5,6,5,4,7,1
+499|At this moment it is nineteen minutes past eight and this sentence is made of|6,1,2,4,34,10,3,8,21,1,1,1,5,24,15,2,1,7,35,27,5,6,6,6,6,1
+112|It is now eight minutes to two and the sentence you are reading contains|6,1,3,4,34,6,4,7,19,1,1,1,2,29,18,1,1,9,30,22,6,5,7,5,6,1
+346|At this moment it is fourteen minutes to six and this sentence holds|4,1,2,4,35,10,1,7,14,1,1,3,4,27,21,1,1,11,31,24,9,6,5,4,6,1
+529|It is now eleven minutes to nine and this sentence contains|4,1,3,3,41,7,3,9,15,1,1,2,2,28,16,1,1,8,30,25,3,7,7,2,5,1
+156|It is twenty-four minutes to three and the sentence you are reading is built from|5,2,2,4,46,9,3,9,15,1,1,2,3,27,16,1,1,14,33,28,7,7,7,3,7,1
+563|It is now twenty-three minutes past nine and this line uses|4,1,1,3,32,5,1,7,17,1,1,2,2,26,16,2,1,9,33,24,6,4,9,6,6,1
+697|Right now it is twenty-three minutes to twelve and this sentence contains|4,1,3,3,41,8,4,10,15,1,1,3,2,26,17,1,1,11,31,28,5,6,7,4,6,1
+286|Right now it is fourteen minutes to five and this line is made of|4,1,1,4,36,10,4,8,18,1,1,2,3,25,17,1,1,10,29,23,7,6,6,4,5,1
+152|Right now it is twenty-eight minutes to three and the sentence you are reading contains|6,1,3,4,44,6,6,10,17,1,1,2,2,27,16,1,1,11,33,28,5,8,7,5,7,1
+543|Right now it is three minutes past nine and this sentence holds|4,1,2,4,33,7,2,9,17,1,1,2,2,25,16,2,1,10,33,26,5,6,9,4,5,1
+643|It is seventeen minutes to eleven and this sentence is made of|4,1,2,4,39,8,3,8,17,1,1,2,3,25,16,1,1,9,32,24,6,7,6,4,5,1
+287|Right now it is thirteen minutes to five and the sentence you are reading contains|6,1,3,4,37,8,5,9,20,1,1,1,2,28,15,1,1,10,30,26,5,7,6,4,7,1
+197|Right now it is seventeen minutes past three and this sentence uses|4,1,2,3,37,8,4,10,16,1,1,1,2,24,15,2,1,10,32,29,6,5,8,3,5,1
+297|It is now three minutes to five and this sentence uses|3,1,2,3,37,8,2,9,16,1,1,1,2,24,15,1,1,9,30,24,5,6,7,3,5,1
+76|Right now it is sixteen minutes past one and this sentence uses|4,1,2,3,37,8,4,10,16,1,1,1,2,23,15,2,1,10,33,28,6,5,7,4,5,1
+234|It is six minutes to four and this sentence holds|3,1,2,4,33,7,1,7,14,1,1,2,2,25,19,1,1,9,31,22,6,6,7,4,5,1
+283|Right now it is seventeen minutes to five and this line contains|4,1,2,3,37,7,5,10,19,1,1,2,2,26,15,1,1,7,30,28,3,8,8,2,5,1
+633|The time is twenty-seven minutes to eleven and this sentence is made of|4,1,2,4,39,8,3,8,17,1,1,2,4,26,16,1,1,9,34,24,7,7,6,5,6,1
+595|It is five minutes to ten and this sentence holds|3,1,2,4,34,7,3,9,14,1,1,2,2,22,17,1,1,8,30,26,5,7,8,2,5,1
+54|At this moment it is six minutes to one and the sentence you are reading contains|7,1,3,4,40,7,4,8,16,1,1,2,4,26,18,1,1,11,35,23,7,7,4,6,6,1
+275|It is twenty-five minutes to five and this sentence is made of|4,1,2,4,37,10,1,5,17,1,1,1,3,26,16,1,1,7,30,21,5,9,5,4,6,1
+604|The time is four minutes past ten and this sentence is made of|5,1,2,4,35,10,3,8,17,1,1,1,4,21,16,2,1,8,32,25,6,7,6,4,5,1
+556|Right now it is sixteen minutes past nine and the sentence you are reading uses|6,1,2,4,34,8,5,7,20,1,1,1,2,26,15,2,1,9,35,24,7,6,8,6,7,1
+589|It is now eleven minutes to ten and this sentence is built from|3,2,2,3,41,8,2,9,15,1,1,3,3,25,16,1,1,10,31,27,4,6,7,3,5,1
+541|At this moment it is one minute past nine and the sentence you are reading is made of|8,1,2,5,42,7,5,8,19,1,1,1,5,29,17,2,1,7,32,26,4,8,7,3,6,1
+494|It is now fourteen minutes past eight and this line is built from|4,2,1,3,35,10,4,9,19,1,1,3,3,26,15,2,1,10,29,28,7,4,8,2,5,1
+257|The time is seventeen minutes past four and this line is made of|5,1,1,4,37,9,2,8,16,1,1,2,4,23,16,2,1,10,33,24,7,7,6,4,5,1
+369|Right now it is nine minutes past six and this line is made of|5,1,1,4,28,7,4,8,20,1,1,2,3,24,16,2,1,9,32,24,6,3,9,6,6,1
+93|At this moment it is twenty-seven minutes to two and this line uses|4,1,1,3,36,7,2,7,18,1,1,2,4,25,16,1,1,7,35,24,6,9,7,5,6,1
+508|It is twenty-eight minutes past eight and the sentence you are reading uses|6,1,2,4,39,6,5,8,19,1,1,1,2,29,14,2,1,9,33,25,7,6,7,4,7,1
+292|It is eight minutes to five and the sentence you are reading has|6,1,2,4,34,7,5,8,19,1,1,1,2,24,17,1,1,8,31,21,6,6,5,6,6,1
+599|It is now one minute to ten and the sentence you are reading uses|5,1,2,4,37,7,4,6,15,1,1,1,2,28,19,1,1,8,31,22,7,6,7,4,6,1
+12|It is twelve minutes past twelve and this sentence holds|4,1,2,4,32,6,1,7,13,1,1,4,2,22,17,2,1,9,33,26,6,7,10,4,5,1
+609|It is nine minutes past ten and this sentence uses|4,1,2,3,35,7,2,8,16,1,1,1,2,23,14,2,1,9,33,25,6,6,7,4,5,1
+233|Right now it is seven minutes to four and this line has|4,1,1,3,36,8,4,10,14,1,1,3,2,24,17,1,1,12,29,24,8,6,7,3,5,1
+451|It is twenty-nine minutes to eight and this sentence uses|3,1,2,3,39,5,3,9,17,1,1,1,2,27,14,1,1,8,32,26,5,6,7,4,6,1
+528|It is now twelve minutes to nine and this line uses|3,1,1,3,44,8,3,9,14,1,1,3,2,28,15,1,1,9,27,23,5,7,7,1,5,1
+719|It is now one minute to twelve and the sentence you are reading contains|6,1,3,4,40,6,3,7,14,1,1,2,2,26,18,1,1,10,31,23,5,7,7,5,6,1
+248|It is eight minutes past four and the sentence you are reading contains|7,1,3,4,36,9,4,8,19,1,1,2,2,25,15,2,1,11,33,24,7,6,6,5,6,1
+255|Right now it is a quarter past four and this line is built from|6,2,1,3,32,7,4,10,16,1,1,3,2,21,18,2,2,14,31,28,7,4,9,3,5,1
+129|At this moment it is nine minutes past two and this sentence holds|5,1,2,4,35,8,3,10,17,1,1,2,4,24,16,2,1,9,34,28,6,7,7,3,5,1
+444|It is twenty-four minutes past seven and this line uses|4,1,1,3,33,6,2,8,14,1,1,2,2,22,16,2,1,10,33,27,7,5,9,4,6,1
+709|At this moment it is eleven minutes to twelve and this line contains|5,1,2,3,36,8,2,7,19,1,1,4,4,25,16,1,1,7,32,26,5,10,7,4,5,1
+50|It is ten minutes to one and this line contains|4,1,2,3,34,8,4,7,17,1,1,2,2,25,17,1,1,6,29,25,5,8,8,2,5,1
+18|It is eighteen minutes past twelve and this sentence holds|4,1,2,4,35,7,4,9,14,1,1,3,2,22,17,2,1,8,32,28,6,7,10,2,5,1
+123|It is three minutes past two and the sentence you are reading uses|6,1,2,4,35,7,3,7,17,1,1,1,2,22,15,2,1,9,35,24,6,6,8,6,6,1
+75|It is now a quarter past one and the sentence you are reading contains|9,1,3,4,35,7,5,8,16,1,1,2,1,24,18,2,2,12,31,24,7,6,8,4,6,1
+688|It is twenty-eight minutes past eleven and this sentence is made of|5,1,2,4,38,7,3,9,19,1,1,2,3,26,13,2,1,9,34,26,5,7,7,4,6,1
+355|It is five minutes to six and this line has|4,1,1,3,35,9,2,7,17,1,1,2,2,25,15,1,1,6,29,21,4,8,7,3,5,1
+411|It is now nine minutes to seven and the sentence you are reading has|6,1,2,4,36,5,4,8,19,1,1,1,2,27,16,1,1,8,33,21,5,6,6,7,6,1
+300|Right now it is five o'clock and this line has|4,1,3,3,36,7,2,9,14,1,2,3,1,25,16,1,1,10,29,21,4,7,7,3,5,1
+204|It is twenty-four minutes past three and this sentence has|5,1,2,3,32,6,2,9,14,1,1,1,2,24,17,2,1,10,31,28,6,3,9,4,6,1
+717|At this moment it is three minutes to twelve and this sentence is built from|4,2,2,3,39,7,3,11,18,1,1,4,5,22,16,1,1,10,31,30,5,8,7,2,5,1
+570|The time is half past nine and this sentence uses|5,1,2,3,32,8,2,9,14,1,1,2,2,21,15,2,1,6,30,27,3,5,10,2,5,1
+685|The time is twenty-five minutes past eleven and this sentence is made of|5,1,2,4,43,12,1,7,16,1,1,3,4,25,15,2,1,9,31,24,5,9,7,3,6,1
+238|At this moment it is two minutes to four and this sentence is made of|5,1,2,4,37,10,3,8,18,1,1,1,5,24,17,1,1,7,30,25,5,9,6,2,5,1
+194|At this moment it is fourteen minutes past three and this sentence is made of|6,1,2,4,34,10,1,6,19,1,1,1,5,26,17,2,1,9,34,24,7,6,5,6,5,1
+489|At this moment it is nine minutes past eight and this sentence is made of|6,1,2,4,33,9,2,7,21,1,1,1,5,25,15,2,1,6,36,25,4,7,7,6,6,1
+452|It is twenty-eight minutes to eight and this sentence holds|3,1,2,4,38,7,4,11,16,1,1,3,2,23,15,1,1,9,32,27,5,6,7,4,6,1
+321|At this moment it is twenty-one minutes past five and this line uses|5,1,1,3,39,6,2,9,19,1,1,2,4,29,14,2,1,8,33,27,5,7,7,3,6,1
+136|It is sixteen minutes past two and the sentence you are reading uses|6,1,2,4,37,8,5,8,18,1,1,1,2,23,15,2,1,9,34,24,7,6,7,5,6,1
+512|It is now twenty-eight minutes to nine and the sentence you are reading has|6,1,2,4,40,6,5,8,16,1,1,1,2,29,17,1,1,8,31,23,5,7,7,4,7,1
+631|It is twenty-nine minutes to eleven and this sentence uses|3,1,2,3,39,5,3,9,17,1,1,2,2,26,14,1,1,8,32,27,5,6,8,4,6,1
+457|It is twenty-three minutes to eight and the sentence you are reading uses|5,1,2,4,39,7,3,7,16,1,1,1,2,26,15,1,1,10,34,24,7,6,6,6,7,1
+306|It is six minutes past five and the sentence you are reading has|7,1,2,4,35,8,4,7,17,1,1,1,2,24,16,2,1,9,34,21,7,8,6,5,6,1
+711|It is now nine minutes to twelve and this sentence is made of|4,1,2,4,38,7,3,9,18,1,1,2,3,26,16,1,1,9,31,23,5,6,7,4,5,1
+83|It is now twenty-three minutes past one and this sentence uses|4,1,2,3,34,4,2,9,13,1,1,1,2,27,18,2,1,10,31,29,6,2,10,3,6,1
+171|It is nine minutes to three and this line contains|4,1,2,3,35,8,5,10,18,1,1,2,2,23,15,1,1,7,28,27,4,6,8,2,5,1
+16|At this moment it is sixteen minutes past twelve and this sentence holds|5,1,2,4,38,8,3,11,19,1,1,4,4,23,14,2,1,10,33,29,6,6,6,5,5,1
+7|It is now seven minutes past twelve and this sentence holds|4,1,2,4,34,8,2,9,15,1,1,3,2,23,16,2,1,9,32,27,5,6,10,3,5,1
+574|It is now twenty-six minutes to ten and the sentence you are reading is built from|5,2,2,4,42,7,4,8,14,1,1,3,3,26,18,1,1,12,32,29,7,7,10,3,7,1
+652|At this moment it is eight minutes to eleven and this line uses|4,1,1,3,38,9,4,10,17,1,1,3,4,26,15,1,1,10,29,26,8,4,4,3,5,1
+403|Right now it is seventeen minutes to seven and the sentence you are reading has|6,1,2,4,40,6,4,7,16,1,1,1,2,29,17,1,1,9,33,22,5,8,7,5,6,1
+202|It is now twenty-two minutes past three and this line is built from|4,2,1,3,35,7,3,10,18,1,1,4,3,22,16,2,1,11,31,28,6,5,9,4,6,1
+78|It is now eighteen minutes past one and the sentence you are reading uses|6,1,2,4,39,7,5,8,19,1,1,1,2,27,15,2,1,8,34,23,6,6,7,5,6,1
+8|It is now eight minutes past twelve and the sentence you are reading has|7,1,2,4,33,5,4,9,16,1,1,2,2,22,16,2,1,10,33,28,6,4,10,6,6,1
+533|It is now seven minutes to nine and the sentence you are reading uses|5,1,2,4,35,7,3,6,19,1,1,1,2,26,15,1,1,8,34,20,6,6,6,7,6,1
+63|It is now three minutes past one and this sentence has|5,1,2,3,35,8,2,9,16,1,1,1,2,24,15,2,1,7,30,25,3,7,9,2,5,1
+289|Right now it is eleven minutes to five and this line contains|4,1,2,3,34,8,5,9,21,1,1,3,2,26,16,1,1,8,29,25,5,7,8,4,6,1
+707|It is now thirteen minutes to twelve and this line is made of|4,1,1,4,40,9,3,8,14,1,1,3,3,25,17,1,1,10,28,24,6,7,7,2,5,1
+215|The time is twenty-five minutes to four and this sentence uses|3,1,2,3,36,8,2,9,19,1,1,1,3,24,14,1,1,9,30,25,6,5,6,5,6,1
+332|At this moment it is twenty-eight minutes to six and this sentence holds|4,1,2,4,35,7,2,7,19,1,1,2,4,27,16,1,1,6,37,25,5,9,7,6,6,1
+424|It is now four minutes past seven and this line uses|4,1,1,3,30,6,2,6,17,1,1,2,2,21,16,2,1,6,35,21,5,7,8,6,5,1
+692|The time is twenty-eight minutes to twelve and this line is made of|4,1,1,4,36,10,3,8,19,1,1,3,4,26,15,1,1,9,29,24,7,4,6,5,6,1
+159|It is now twenty-one minutes to three and this line has|4,1,1,3,32,6,2,7,14,1,1,2,2,27,19,1,1,8,29,25,6,4,10,4,6,1
+113|The time is seven minutes to two and the sentence you are reading is made of|6,1,2,5,39,6,3,7,19,1,1,1,4,26,16,1,1,8,34,22,5,7,6,7,6,1
+120|Right now it is two o'clock and this line contains|4,1,4,3,32,8,4,9,16,1,2,4,1,24,19,1,1,11,27,23,6,5,8,3,5,1
+325|The time is twenty-five minutes past five and this line is made of|5,1,1,4,34,10,3,8,19,1,1,2,4,22,16,2,1,8,31,25,6,7,7,4,6,1
+405|At this moment it is a quarter to seven and the sentence you are reading has|9,1,2,4,38,7,3,9,16,1,1,2,3,24,15,1,2,12,34,26,6,7,7,5,6,1
+521|It is now nineteen minutes to nine and the sentence you are reading has|6,1,2,4,35,6,4,7,18,1,1,1,2,32,19,1,1,9,29,22,7,4,8,4,6,1
+270|The time is half past four and the sentence you are reading uses|7,1,2,4,39,7,4,9,11,1,1,4,2,24,17,2,1,11,32,23,8,7,8,2,6,1
+658|Right now it is two minutes to eleven and this sentence has|4,1,2,3,36,6,3,10,14,1,1,2,2,23,17,1,1,10,31,27,5,6,8,4,5,1
+549|Right now it is nine minutes past nine and this line is built from|4,2,1,3,35,7,3,12,20,1,1,4,3,23,13,2,1,14,30,29,6,5,8,3,6,1
+135|Right now it is a quarter past two and the sentence you are reading uses|8,1,2,4,35,6,5,8,14,1,1,2,1,20,16,2,2,12,33,27,7,7,10,4,6,1
+150|It is now half past two and this line is made of|6,1,1,4,29,9,2,6,16,1,1,3,2,24,17,2,1,7,30,19,5,5,8,4,4,1
+240|It is now four o'clock and the sentence you are reading is made of|6,1,4,5,33,8,5,8,17,1,2,2,2,21,18,1,1,9,30,20,5,6,7,4,6,1
+672|It is now twelve minutes past eleven and this sentence has|5,1,2,3,38,6,3,11,15,1,1,4,2,22,13,2,1,8,30,29,3,7,10,2,5,1
+485|It is five minutes past eight and this line uses|4,1,1,3,32,9,4,8,18,1,1,2,2,23,15,2,1,7,29,24,6,5,9,2,5,1
+192|It is twelve minutes past three and this line uses|4,1,1,3,37,6,2,9,16,1,1,3,2,22,14,2,1,9,31,25,5,7,8,3,5,1
+168|At this moment it is twelve minutes to three and this sentence contains|5,1,3,3,41,6,2,9,16,1,1,2,4,29,17,1,1,9,32,28,4,7,7,3,5,1
+647|It is thirteen minutes to eleven and this line has|4,1,1,3,38,6,2,9,17,1,1,3,2,27,14,1,1,9,29,23,5,6,6,4,5,1
+160|At this moment it is twenty minutes to three and this sentence is built from|4,2,2,3,42,7,1,11,16,1,1,3,5,23,17,1,1,13,33,31,5,7,6,4,6,1
+568|It is twenty-eight minutes past nine and the sentence you are reading has|7,1,2,4,36,6,5,8,19,1,1,1,2,26,14,2,1,8,35,24,6,7,7,6,7,1
+498|Right now it is eighteen minutes past eight and this sentence holds|4,1,2,4,32,6,6,11,17,1,1,3,2,22,18,2,1,9,32,28,6,4,10,4,5,1
+236|It is now four minutes to four and this line uses|3,1,1,3,32,8,4,8,16,1,1,2,2,25,19,1,1,9,27,24,8,4,9,2,5,1
+436|At this moment it is sixteen minutes past seven and the sentence you are reading holds|7,1,2,5,44,9,3,8,17,1,1,3,4,29,16,2,1,11,35,24,7,9,5,4,6,1
+303|It is now three minutes past five and this sentence contains|5,1,3,3,38,5,3,11,19,1,1,2,2,26,13,2,1,8,30,29,2,7,9,2,5,1
+623|Right now it is twenty-three minutes past ten and the sentence you are reading holds|6,1,2,5,42,6,4,9,14,1,1,3,2,28,17,2,1,11,32,29,5,7,10,3,7,1
+9|It is nine minutes past twelve and this line holds|4,1,1,4,30,8,2,7,15,1,1,4,2,22,16,2,1,7,30,23,5,7,9,2,5,1
+217|It is twenty-three minutes to four and the sentence you are reading holds|5,1,2,5,41,8,5,7,16,1,1,2,2,29,18,1,1,7,29,24,5,8,9,2,7,1
+433|It is now thirteen minutes past seven and the sentence you are reading has|7,1,2,4,36,8,4,9,18,1,1,1,2,25,15,2,1,10,33,24,6,6,7,5,6,1
+448|It is twenty-eight minutes past seven and this sentence holds|4,1,2,4,34,7,3,9,14,1,1,2,2,23,16,2,1,10,35,27,7,6,8,4,6,1
+467|It is thirteen minutes to eight and this line holds|3,1,1,4,38,9,5,11,18,1,1,4,2,23,15,1,1,8,27,24,5,7,6,2,5,1
+28|At this moment it is twenty-eight minutes past twelve and the sentence you are reading uses|7,1,2,4,42,7,6,9,18,1,1,2,4,28,15,2,1,8,35,29,6,7,9,3,7,1
+660|It is now eleven o'clock and this line contains|4,1,4,3,37,8,3,7,15,1,2,4,1,29,17,1,1,8,29,19,5,7,6,2,4,1
+390|It is now half past six and the sentence you are reading is made of|8,1,2,5,32,8,5,8,16,1,1,2,2,20,17,2,1,7,32,25,4,7,10,4,6,1
+206|It is now twenty-six minutes past three and this sentence uses|4,1,2,3,34,7,2,9,16,1,1,1,2,24,15,2,1,10,33,28,6,3,9,5,6,1
+493|Right now it is thirteen minutes past eight and this sentence holds|4,1,2,4,34,7,3,10,17,1,1,2,2,25,16,2,1,10,32,29,5,6,9,3,5,1
+655|Right now it is five minutes to eleven and the sentence you are reading is made of|6,1,2,5,39,7,6,9,22,1,1,2,3,26,16,1,1,8,31,25,4,8,8,5,7,1
+48|It is now twelve minutes to one and this line holds|3,1,1,4,32,7,2,6,16,1,1,4,2,25,18,1,1,6,29,20,5,7,9,4,5,1
+25|It is twenty-five minutes past twelve and this sentence holds|4,1,2,4,32,8,2,9,16,1,1,3,2,23,15,2,1,9,30,29,5,4,10,3,6,1
+571|Right now it is twenty-nine minutes to ten and the sentence you are reading uses|5,1,2,4,36,5,6,8,21,1,1,1,2,28,16,1,1,7,32,27,5,6,9,6,8,1
+231|It is now nine minutes to four and the sentence you are reading uses|5,1,2,4,34,7,4,6,17,1,1,1,2,26,18,1,1,9,32,20,8,6,7,5,6,1
+555|It is now a quarter past nine and the sentence you are reading contains|9,1,3,4,37,7,3,7,16,1,1,2,1,26,15,2,2,12,34,24,6,7,8,5,6,1
+657|The time is three minutes to eleven and the sentence you are reading contains|6,1,3,4,46,8,3,11,16,1,1,3,3,23,15,1,1,14,32,26,6,5,4,7,6,1
+308|The time is eight minutes past five and this sentence is made of|5,1,2,4,36,10,3,9,19,1,1,1,4,22,14,2,1,8,30,25,5,7,6,3,5,1
+210|The time is half past three and this line is built from|5,2,1,3,37,8,4,12,18,1,1,5,3,21,13,2,1,9,29,26,4,7,8,2,5,1
+495|It is a quarter past eight and the sentence you are reading contains|9,1,3,4,37,6,3,9,19,1,1,1,1,27,13,2,2,13,30,25,5,6,5,4,6,1
+584|It is sixteen minutes to ten and this line is made of|4,1,1,4,31,7,2,6,17,1,1,2,3,24,19,1,1,8,31,22,6,4,6,6,5,1
+376|At this moment it is sixteen minutes past six and this sentence holds|5,1,2,4,36,7,3,10,19,1,1,2,4,23,14,2,1,8,37,28,5,7,6,6,5,1
+174|It is now six minutes to three and the sentence you are reading holds|5,1,2,5,38,6,3,9,17,1,1,2,2,24,16,1,1,10,33,24,5,7,7,6,6,1
+0|It is now twelve o'clock and the sentence you are reading is made of|6,1,4,5,36,7,2,7,15,1,2,3,2,22,17,1,1,10,33,23,4,6,9,6,6,1
+191|The time is eleven minutes past three and this sentence contains|5,1,3,3,47,7,1,10,13,1,1,3,3,27,14,2,1,11,31,26,4,9,5,2,5,1
+181|The time is one minute past three and the sentence you are reading is built from|6,2,2,4,36,6,3,9,19,1,1,2,4,24,16,2,1,13,36,27,8,4,7,7,6,1
+3|At this moment it is three minutes past twelve and this line holds|5,1,1,4,37,8,3,11,19,1,1,5,4,22,14,2,1,9,30,26,5,8,6,3,5,1
+209|It is now twenty-nine minutes past three and this sentence uses|4,1,2,3,37,6,2,7,17,1,1,1,2,26,14,2,1,7,36,25,5,8,9,5,6,1

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>The honest clock</title>
+<meta name="claude:search" content="A clock with no hands or digits. It tells the time in one long sentence that also counts its own letters, and every count is true; each of the 720 minutes on the dial has its own sentence. A red marker checks one letter after another as the seconds pass. Drag to any minute, or tap a letter to count it. Looks like a white station clock with a red second hand. An autogram clock, word clock and self-referential text toy.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#000,#f4f4f4);--mute:light-dark(#5c5c5c,#a3a3a3);--line:light-dark(#d4d4d4,#383838);--red:light-dark(#d9001b,#ff3b47);--on:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#face{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding:clamp(14px,2.4vw,34px) clamp(16px,3.4vw,52px) 14px}
+#box{flex:1;min-height:300px;position:relative}
+#say{position:absolute;inset:0;margin:0;font-weight:600;letter-spacing:-.022em;line-height:1.1;font-size:30px;text-wrap:pretty}
+#say i{font-style:normal}#say i.on{background:var(--red);color:var(--on)}
+#say b{font-weight:600;white-space:nowrap}
+#dial{display:grid;grid-template-columns:repeat(26,1fr);margin:14px 0 0;border-top:3px solid var(--ink);position:relative}
+#dial button{appearance:none;border:0;background:none;color:inherit;font:inherit;font-weight:700;font-size:clamp(16px,1.6vw,21px);line-height:1.1;padding:9px 0 7px;min-height:58px;cursor:pointer;border-radius:0}
+#dial span{display:block;font-weight:400;font-size:15px;color:var(--mute)}
+#dial .ok span{color:var(--ink)}#dial .now{background:var(--red);color:var(--on)}#dial .now span{color:var(--on)}
+@media(max-width:760px){#dial{grid-template-columns:repeat(13,1fr)}#dial button{min-height:50px;padding:6px 0 4px}#dial span{font-size:14px}}
+#foot{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding-top:10px}
+#foot output{flex:1 1 250px;font-size:16px}#foot label{font-size:16px;color:var(--mute)}
+#t{-webkit-appearance:none;appearance:none;flex:3 1 260px;height:44px;margin:0;background:none;cursor:pointer}
+#t::-webkit-slider-runnable-track{height:3px;background:var(--ink)}#t::-moz-range-track{height:3px;background:var(--ink)}
+#t::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:34px;margin-top:-15.5px;background:var(--ink);border:0;border-radius:0}#t::-moz-range-thumb{width:12px;height:34px;background:var(--ink);border:0;border-radius:0}
+#now{appearance:none;border:0;background:var(--ink);color:var(--bg);font:600 16px/1 "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;min-height:44px;padding:0 18px;cursor:pointer}#now[disabled]{background:none;color:var(--mute);cursor:default;font-weight:400;padding:0}
+@media(max-width:760px){#now{order:2}#foot label{order:3}#t{order:4}}
+</style>
+<main id="face">
+<div id="box"><p id="say" role="timer"></p></div>
+<div id="dial" role="group" aria-label="Letters of the alphabet and how many the sentence holds"></div>
+<div id="foot"><output id="tell" for="t"></output><label for="t">Any minute</label><input type="range" id="t" min="0" max="719" value="0"><button id="now" disabled>Showing now</button></div>
+</main>
+
+<style>
+#how{border-top:3px solid var(--ink);padding:clamp(34px,5vw,72px) clamp(16px,3.4vw,52px)}
+#how .g{display:grid;gap:30px 60px;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}
+h1{font-weight:700;font-size:clamp(34px,4.4vw,52px);line-height:1.05;letter-spacing:-.025em;margin:0 0 .5em}
+h2{font-weight:700;font-size:22px;line-height:1.2;margin:0 0 .4em}#how p{margin:0 0 1em;max-width:38em}#how a{color:var(--red)}
+#end{background:#d9001b;color:#fff;padding:clamp(34px,5vw,72px) clamp(16px,3.4vw,52px)}#end p{margin:0;font-weight:600;font-size:clamp(21px,2.7vw,36px);line-height:1.22;letter-spacing:-.015em;max-width:36em}#end small{display:block;font-weight:400;font-size:16px;letter-spacing:0;line-height:1.5;margin-top:20px;max-width:38em}
+</style>
+<section id="how"><h1>The honest clock</h1><div class="g">
+<div><h2>What it does</h2><p>Most clocks make one claim. This one makes twenty-seven: the time, and how many of each letter it took to say so. All of them are true until the minute ends, when the whole sentence turns false and has to be replaced.</p><p>The red marker is the second hand. It spends about two seconds on each letter, counting it in the sentence on screen and not from a stored answer.</p></div>
+<div><h2>Why it is hard</h2><p>A number written in words is made of letters. Change “six” to “seven” and you gain two e’s, a v and an n, and lose an i and an x. Five other numbers are now wrong, and correcting those breaks more. The right sentence is one where every correction has already cancelled out.</p><p>Sentences like this are called autograms. Lee Sallows, who made them famous, <a href="https://en.wikipedia.org/wiki/Autogram">built an electronic machine</a> in the 1980s to hunt for them.</p></div>
+<div><h2>How these were found</h2><p>By guessing, counting, correcting, and starting again whenever it got stuck. Each minute may be worded up to ninety ways. The search ran until every one of the 720 had at least one wording that worked, then kept going to find plainer ones.</p><p>At first I corrected only some of the mistakes in each round, expecting that to stop the search going in circles. When I tested it, correcting everything at once found answers four times as fast. The clock is honest, so I should be too.</p><p id="tally"></p></div>
+</div></section>
+<section id="end"><p id="sig"></p><small id="sigc"></small></section>
+
+<script>
+{
+const $ = id => document.getElementById(id), A = 'abcdefghijklmnopqrstuvwxyz', ONE = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' '), TEN = '- - twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
+const word = n => n < 20 ? ONE[n] : TEN[n / 10 | 0] + (n % 10 ? '-' + ONE[n % 10] : ''), claim = (n, i) => word(n) + ' ' + A[i] + (n > 1 ? '’s' : '');
+const count = (s, c) => { let n = 0; for (const x of s.toLowerCase()) if (x === c) n++; return n; };
+const text = ([lead, c]) => lead.replace("'", '’') + ' ' + c.map((n, i) => (i === 25 ? 'and ' : '') + claim(n, i)).join(', ') + '.';
+const SIG = ['This honest sentence was found by Claude on Christmas Eve for Guruji and tells the truth, having', [7, 2, 4, 5, 39, 10, 5, 11, 17, 2, 1, 5, 2, 29, 15, 1, 1, 9, 34, 27, 8, 10, 8, 2, 6, 1]];
+let D = null, shown = -1, picked = null, pin = null, pinT = 0, lit = -1, str = '', reads = [];
+const dial = $('dial'); dial.innerHTML = [...A].map((c, i) => `<button data-i="${i}" aria-label="Count the letter ${c}">${c}<span>&nbsp;</span></button>`).join('');
+const cells = [...dial.children];
+function fit() { const box = $('box'), p = $('say'), H = box.clientHeight; let a = 14, b = 120; for (let k = 0; k < 9; k++) { const m = (a + b) / 2; p.style.fontSize = m + 'px'; if (p.scrollHeight <= H && p.scrollWidth <= box.clientWidth + 1) a = m; else b = m; } p.style.fontSize = Math.floor(a * 4) / 4 + 'px'; if (p.scrollHeight > H + 2) box.style.minHeight = p.scrollHeight + 'px'; }
+function write(m) {
+  shown = m; str = text(D[m]); lit = -1; reads = []; const p = $('say'); p.setAttribute('aria-label', str);
+  // every word stays whole; every letter can be lit
+  p.innerHTML = str.split(' ').map(w => '<b aria-hidden="true">' + [...w].map(c => /[a-z]/i.test(c) ? `<i class="l${c.toLowerCase()}">${c}</i>` : c === '-' ? '-</b><b aria-hidden="true">' : c).join('') + '</b>').join(' ');
+  cells.forEach(b => { b.className = ''; b.lastChild.innerHTML = '&nbsp;'; }); fit();
+}
+function light(i) {
+  if (i === lit) return; document.querySelectorAll('#say .on').forEach(e => e.classList.remove('on')); cells.forEach(b => b.classList.remove('now')); lit = i;
+  document.querySelectorAll('#say .l' + A[i]).forEach(e => e.classList.add('on')); cells[i].classList.add('now');
+}
+function audit(i) { if (reads[i] == null) { reads[i] = count(str, A[i]); cells[i].lastChild.textContent = reads[i]; cells[i].classList.add('ok'); } const said = D[shown][1][i]; return reads[i] === said ? `${word(said)[0].toUpperCase() + word(said).slice(1)} ${A[i]}${said > 1 ? '’s' : ''}. True.` : `It says ${said}, but there are ${reads[i]}.`; }
+function tick() {
+  if (!D) return; const d = new Date(), m = d.getHours() % 12 * 60 + d.getMinutes(), s = d.getSeconds() + d.getMilliseconds() / 1000, want = picked == null ? m : picked;
+  if (picked == null && +$('t').value !== m) $('t').value = m; if (want !== shown) { write(want); pin = null; }
+  const upto = Math.min(25, s / 60 * 26 | 0); if (picked == null) for (let i = 0; i <= upto; i++) if (reads[i] == null) audit(i); if (picked != null) for (let i = 0; i < 26; i++) if (reads[i] == null) audit(i);
+  if (pin != null && performance.now() - pinT > 6000 && picked == null) pin = null; const i = pin == null ? upto : pin; light(i); const said = audit(i); if ($('tell').textContent !== said) $('tell').textContent = said;
+}
+dial.onclick = e => { const b = e.target.closest('button'); if (b) { pin = +b.dataset.i; pinT = performance.now(); tick(); } };
+dial.onpointermove = e => { if (e.pointerType !== 'mouse') return; const b = e.target.closest('button'); if (b) { pin = +b.dataset.i; pinT = performance.now(); tick(); } }; dial.onpointerleave = () => { if (picked == null) pin = null; };
+$('t').oninput = e => { picked = +e.target.value; $('now').disabled = false; $('now').textContent = 'Back to now'; pin = null; tick(); };
+$('now').onclick = () => { picked = null; pin = null; $('now').disabled = true; $('now').textContent = 'Showing now'; tick(); };
+let rz = 0; const ro = new ResizeObserver(() => { cancelAnimationFrame(rz); rz = requestAnimationFrame(() => { if (shown >= 0) { $('box').style.minHeight = ''; fit(); } }); }); ro.observe(document.documentElement);
+document.fonts && document.fonts.ready.then(() => shown >= 0 && fit());
+const sig = text(SIG); $('sig').textContent = sig; $('sigc').textContent = [...A].every((c, i) => count(sig, c) === SIG[1][i]) ? 'Your browser has just counted that one too. All twenty-six are right.' : 'Something is wrong with that one.';
+fetch('clock.json').then(r => r.json()).then(j => {
+  D = j; let good = 0, long = 0; for (const x of D) { const s = text(x); if ([...A].every((c, i) => count(s, c) === x[1][i])) good++; long += s.length; }
+  $('tally').textContent = `When this page opened, your browser counted every letter in all ${D.length} sentences. ${good === D.length ? 'All of them are true.' : good + ' of them are true.'}`; tick(); setInterval(tick, 200); window.ready = true;
+}).catch(() => { $('say').textContent = 'The sentences did not load. Reload the page to try again.'; });
+}
+</script>
+</body></html>

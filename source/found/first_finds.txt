@@ -1,0 +1,73 @@
+762|This honest sentence was built by Claude for Guruji on Christmas Eve and it holds|6,3,4,5,32,9,3,10,19,2,1,4,2,22,15,1,1,10,35,26,7,6,8,5,6,1
+261|This one sentence was bred by Claude on Christmas Eve and it uses|6,3,4,5,34,9,2,8,15,1,1,3,2,20,14,1,1,11,34,20,7,6,6,5,6,1
+174|This one sentence was found by Claude for Guruji on Christmas Eve and counts itself, finding|6,2,5,6,34,10,6,9,21,2,1,3,2,26,15,1,1,8,38,25,7,7,8,6,7,1
+509|This little sentence was found by Claude on Christmas Eve for Guruji and it holds|6,2,4,6,37,7,3,10,18,2,1,5,2,23,13,1,1,10,37,25,6,9,7,5,6,1
+658|This little sentence was written by Claude on Christmas Eve and counts itself, finding|6,2,5,5,39,7,5,10,21,1,1,6,2,28,12,1,1,8,33,29,4,8,9,3,7,1
+490|This very sentence was written by Claude on Christmas Eve and is made of|7,2,4,5,42,8,4,11,14,1,1,3,3,21,16,1,1,13,32,26,5,8,8,3,7,1
+323|This one sentence was written by Claude on Christmas Eve and it contains|7,2,5,4,37,8,4,10,16,1,1,2,2,24,15,1,1,10,33,28,5,7,8,3,6,1
+504|This little sentence was found by Claude for Guruji on Christmas Eve and counts itself, finding|6,2,5,6,34,9,6,9,23,2,1,5,2,27,14,1,1,9,38,26,8,7,8,6,7,1
+449|This very sentence was built by Claude on Christmas Eve for Guruji and counts itself, finding|6,3,5,5,37,8,6,10,22,2,1,5,2,23,11,1,1,9,36,27,6,10,8,5,8,1
+553|This little sentence was made by Claude on Christmas Eve and it holds|7,2,4,6,35,6,2,10,18,1,1,5,3,21,13,1,1,9,35,23,4,7,6,6,6,1
+823|This honest sentence was written by Claude on Christmas Eve and counts itself, finding|6,2,5,5,35,10,4,9,20,1,1,3,2,27,14,1,1,9,35,26,6,8,8,4,7,1
+184|This one sentence was found by Claude on Christmas Eve for Guruji and it uses|6,2,4,5,32,8,4,8,17,2,1,2,2,23,17,1,1,10,36,24,9,6,9,5,6,1
+23|This sentence was found by Claude on Christmas Eve and contains|7,2,5,5,33,8,2,7,16,1,1,2,2,25,16,1,1,7,34,22,5,9,9,4,6,1
+96|This sentence was bred by Claude on Christmas Eve and it uses|6,3,4,5,38,8,3,10,15,1,1,4,2,19,12,1,1,11,33,22,6,7,6,4,5,1
+480|This very sentence was written by Claude on Christmas Eve for Guruji and uses|6,2,4,4,36,10,3,8,16,2,1,2,2,23,15,1,1,14,35,25,9,7,9,4,7,1
+650|This little sentence was written by Claude on Christmas Eve and contains|7,2,5,4,39,5,3,10,18,1,1,5,2,26,12,1,1,9,32,27,3,8,9,3,6,1
+504|This little sentence was found by Claude for Guruji on Christmas Eve and counts itself, finding|6,2,5,6,34,9,6,9,23,2,1,5,2,27,14,1,1,9,38,26,8,7,8,6,7,1
+823|This honest sentence was written by Claude on Christmas Eve and counts itself, finding|6,2,5,5,35,10,4,9,20,1,1,3,2,27,14,1,1,9,35,26,6,8,8,4,7,1
+174|This one sentence was found by Claude for Guruji on Christmas Eve and counts itself, finding|6,2,5,6,34,10,6,9,21,2,1,3,2,26,15,1,1,8,38,25,7,7,8,6,7,1
+689|This honest sentence was found by Claude on Christmas Eve and uses|6,2,4,5,38,8,3,11,15,1,1,3,2,22,14,1,1,9,36,23,6,7,7,5,6,1
+173|This one sentence was found by Claude for Guruji on Christmas Eve and it uses|6,2,4,5,32,8,4,8,17,2,1,2,2,23,17,1,1,10,36,24,9,6,9,5,6,1
+187|This one sentence was found by Claude on Christmas Eve and holds|6,2,4,6,31,8,3,10,15,1,1,3,2,20,16,1,1,8,34,22,5,5,7,6,6,1
+726|This honest sentence was bred by Claude for Guruji on Christmas Eve and holds|6,3,4,6,35,8,4,10,15,2,1,4,2,21,16,1,1,11,38,22,7,7,7,6,6,1
+809|This honest sentence was written by Claude on Christmas Eve for Guruji and is made of|7,2,4,5,43,12,5,11,15,2,1,4,3,21,17,1,1,14,34,26,8,8,8,3,6,1
+92|This sentence was bred by Claude on Christmas Eve and it contains|7,3,5,5,38,5,3,10,17,1,1,2,2,25,13,1,1,8,32,27,2,9,9,2,6,1
+793|This honest sentence was written by Claude for Guruji on Christmas Eve and contains|7,2,5,4,36,10,4,9,19,2,1,3,2,26,15,1,1,11,35,25,7,8,8,4,6,1
+516|This little sentence was found by Claude on Christmas Eve for Guruji and tells the truth, having|7,2,4,5,41,11,4,9,15,2,1,8,2,27,16,1,1,11,34,25,9,10,7,3,6,1
+511|This little sentence was found by Claude on Christmas Eve for Guruji and it has|7,2,4,5,37,11,4,9,17,2,1,5,2,24,15,1,1,10,33,25,8,9,8,2,6,1
+810|This honest sentence was written by Claude on Christmas Eve for Guruji and uses|6,2,4,4,32,6,3,9,16,2,1,2,2,24,17,1,1,13,38,27,9,4,10,6,6,1
+553|This little sentence was made by Claude on Christmas Eve and it holds|7,2,4,6,35,6,2,10,18,1,1,5,3,21,13,1,1,9,35,23,4,7,6,6,6,1
+173|This one sentence was found by Claude for Guruji on Christmas Eve and it uses|6,2,4,5,32,8,4,8,17,2,1,2,2,23,17,1,1,10,36,24,9,6,9,5,6,1
+531|This little sentence was made by Claude for Guruji on Christmas Eve and it holds|7,2,4,6,35,8,4,10,19,2,1,6,3,20,13,1,1,11,35,24,7,8,6,5,6,1
+57|This sentence was made by Claude on Christmas Eve and has|8,2,4,5,37,6,2,10,11,1,1,3,3,21,14,1,1,10,33,21,5,7,6,4,6,1
+823|This honest sentence was written by Claude on Christmas Eve and counts itself, finding|6,2,5,5,35,10,4,9,20,1,1,3,2,27,14,1,1,9,35,26,6,8,8,4,7,1
+321|This one sentence was written by Claude on Christmas Eve and has|7,2,4,4,38,7,2,10,11,1,1,4,2,23,15,1,1,12,33,24,6,7,9,3,6,1
+173|This one sentence was found by Claude for Guruji on Christmas Eve and it uses|6,2,4,5,37,10,3,9,16,2,1,3,2,23,15,1,1,12,35,24,9,7,8,4,6,1
+810|This honest sentence was written by Claude on Christmas Eve for Guruji and uses|6,2,4,4,32,6,3,9,16,2,1,2,2,24,17,1,1,13,38,27,9,4,10,6,6,1
+312|This one sentence was written by Claude on Christmas Eve for Guruji and it contains|7,2,5,4,38,8,4,9,19,2,1,3,2,29,15,1,1,12,34,26,7,7,9,3,6,1
+306|This one sentence was written by Claude for Guruji on Christmas Eve and counts itself, finding|6,2,5,5,36,8,6,9,22,2,1,3,2,27,14,1,1,9,37,28,6,8,10,5,7,1
+198|This one sentence was made by Claude for Guruji on Christmas Eve and holds|7,2,4,6,38,9,4,11,15,2,1,4,3,22,16,1,1,13,35,23,8,7,7,4,6,1
+394|This very sentence was made by Claude on Christmas Eve and counts itself, finding|7,2,5,6,37,9,4,8,18,1,1,4,3,25,12,1,1,9,35,20,6,10,6,4,7,1
+760|This honest sentence was built by Claude for Guruji on Christmas Eve and contains|7,3,5,4,36,10,3,9,17,2,1,4,2,25,15,1,1,12,36,24,9,8,7,4,6,1
+692|This honest sentence was found by Claude on Christmas Eve and tells the truth, having|7,2,4,5,39,6,3,13,17,1,1,4,2,28,13,1,1,10,37,27,6,9,6,5,6,1
+531|This little sentence was made by Claude for Guruji on Christmas Eve and it holds|7,2,4,6,35,8,4,10,19,2,1,6,3,20,13,1,1,11,35,24,7,8,6,5,6,1
+559|This little sentence was made by Claude on Christmas Eve and counts itself, finding|7,2,5,6,39,8,4,9,20,1,1,6,3,27,11,1,1,8,35,23,5,9,6,4,7,1
+174|This one sentence was found by Claude for Guruji on Christmas Eve and counts itself, finding|6,2,5,6,34,10,6,9,21,2,1,3,2,26,15,1,1,8,38,25,7,7,8,6,7,1
+158|This sentence was written by Claude on Christmas Eve and it contains|7,2,5,4,32,6,2,7,16,1,1,2,2,23,15,1,1,8,37,26,4,7,10,6,6,1
+397|This very sentence was bred by Claude for Guruji on Christmas Eve and contains|7,3,5,5,41,9,3,9,16,2,1,2,2,27,15,1,1,13,33,24,5,9,8,2,7,1
+671|This honest sentence was found by Claude on Christmas Eve for Guruji and holds|6,2,4,6,35,7,5,11,17,2,1,4,2,22,16,1,1,9,38,23,7,8,8,6,6,1
+405|This very sentence was bred by Claude for Guruji on Christmas Eve and counts itself, finding|6,3,5,6,38,9,6,11,22,2,1,4,2,25,13,1,1,13,35,27,7,9,8,4,8,1
+185|This one sentence was found by Claude on Christmas Eve for Guruji and counts itself, finding|6,2,5,6,34,10,6,9,21,2,1,3,2,26,15,1,1,8,38,25,7,7,8,6,7,1
+146|This sentence was written by Claude on Christmas Eve for Guruji and it holds|6,2,4,5,34,8,4,10,17,2,1,3,2,22,16,1,1,13,35,27,8,7,9,4,6,1
+688|This honest sentence was found by Claude on Christmas Eve and is made of|7,2,4,6,41,9,2,7,12,1,1,4,3,25,17,1,1,8,37,17,6,11,6,4,5,1
+507|This little sentence was found by Claude on Christmas Eve for Guruji and contains|7,2,5,5,37,11,3,7,16,2,1,5,2,24,15,1,1,10,36,24,8,10,7,4,6,1
+692|This honest sentence was found by Claude on Christmas Eve and tells the truth, having|7,2,4,5,39,8,3,11,16,1,1,5,2,27,14,1,1,9,36,24,7,10,6,5,6,1
+321|This one sentence was written by Claude on Christmas Eve and has|7,2,4,4,30,6,1,7,13,1,1,2,2,24,17,1,1,10,34,22,6,6,9,5,6,1
+183|This one sentence was found by Claude on Christmas Eve for Guruji and uses|6,2,4,5,31,7,4,7,16,2,1,2,2,24,17,1,1,9,38,20,9,6,8,6,6,1
+721|This honest sentence was made by Claude on Christmas Eve and is made of|8,2,4,6,35,8,4,9,17,1,1,2,4,22,16,1,1,7,36,21,5,8,7,5,6,1
+312|This one sentence was written by Claude on Christmas Eve for Guruji and it contains|7,2,5,4,38,8,4,9,19,2,1,3,2,29,15,1,1,12,34,26,7,7,9,3,6,1
+671|This honest sentence was found by Claude on Christmas Eve for Guruji and holds|6,2,4,6,33,5,2,9,17,2,1,3,2,27,16,1,1,9,39,22,6,6,9,7,6,1
+173|This one sentence was found by Claude for Guruji on Christmas Eve and it uses|6,2,4,5,37,10,3,9,16,2,1,3,2,23,15,1,1,12,35,24,9,7,8,4,6,1
+525|This little sentence was found by Claude on Christmas Eve and it uses|6,2,4,5,35,6,2,9,18,1,1,4,2,23,13,1,1,9,37,23,6,7,7,6,6,1
+360|This very sentence was found by Claude on Christmas Eve and it uses|6,2,4,5,34,9,2,7,15,1,1,2,2,25,16,1,1,9,34,22,7,8,9,3,7,1
+500|This little sentence was found by Claude for Guruji on Christmas Eve and it has|7,2,4,5,37,11,4,9,17,2,1,5,2,24,15,1,1,10,33,25,8,9,8,2,6,1
+119|This sentence was built by Claude on Christmas Eve for Guruji and counts itself, finding|6,3,5,5,38,8,6,10,21,2,1,5,2,23,11,1,1,8,37,26,6,10,7,5,7,1
+301|This one sentence was written by Claude for Guruji on Christmas Eve and it contains|7,2,5,4,38,8,4,9,19,2,1,3,2,29,15,1,1,12,34,26,7,7,9,3,6,1
+343|This very sentence was found by Claude on Christmas Eve for Guruji and has|7,2,4,5,41,8,4,9,11,2,1,5,2,23,16,1,1,11,33,20,7,11,8,2,7,1
+782|This honest sentence was built by Claude on Christmas Eve and contains|7,3,5,4,35,10,2,9,15,1,1,4,2,24,16,1,1,11,34,23,8,7,6,4,6,1
+108|This sentence was built by Claude for Guruji on Christmas Eve and counts itself, finding|6,3,5,5,38,8,6,10,21,2,1,5,2,23,11,1,1,8,37,26,6,10,7,5,7,1
+553|This little sentence was made by Claude on Christmas Eve and it holds|7,2,4,6,35,6,2,10,18,1,1,5,3,21,13,1,1,9,35,23,4,7,6,6,6,1
+804|This honest sentence was written by Claude on Christmas Eve for Guruji and contains|7,2,5,4,36,10,4,9,19,2,1,3,2,26,15,1,1,11,35,25,7,8,8,4,6,1
+173|This one sentence was found by Claude for Guruji on Christmas Eve and it uses|6,2,4,5,37,10,3,9,16,2,1,3,2,23,15,1,1,12,35,24,9,7,8,4,6,1
+681|This honest sentence was found by Claude on Christmas Eve for Guruji and tells the truth, having|7,2,4,5,39,10,5,11,17,2,1,5,2,29,15,1,1,9,34,27,8,10,8,2,6,1
